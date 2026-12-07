@@ -1,0 +1,3944 @@
+[
+  {
+    "repo": "morluto/rea",
+    "path": ".agents/skills/rea-bug-fix/SKILL.md",
+    "sha": "d5436267d2c9552727c71594d423a66fd9916312",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "SKILL.md",
+    "sha": "f45c4ea5c9364a44aa4fd94c603984b61dd495c1",
+    "snippet": ""
+  },
+  {
+    "repo": "morluto/rea",
+    "path": ".agents/skills/rea-tool-design/SKILL.md",
+    "sha": "b381776a80c578185807c09e961b0aa4d1ef7303",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "qa/SKILL.md",
+    "sha": "542b600fbd4c20eefea1b1b25780c21aa40da133",
+    "snippet": ""
+  },
+  {
+    "repo": "morluto/rea",
+    "path": ".agents/skills/rea-artifact-format/SKILL.md",
+    "sha": "3643ae9569cef5da838161ed661b1c8d0870ef67",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "spec/SKILL.md",
+    "sha": "b2ef0723d400b45b44a7ee51c7967c85255dbde6",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "ship/SKILL.md",
+    "sha": "6ca8a72a8b3b1e2f8edbd18ffc8569d009f8eb88",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "port/SKILL.md",
+    "sha": "29753fd86d89a72ae555da7c8593abfd9f47fbe6",
+    "snippet": ""
+  },
+  {
+    "repo": "morluto/rea",
+    "path": ".agents/skills/rea-changelog-update/SKILL.md",
+    "sha": "c4e2ced5307a11bf76ceba50856e0ee5bef1a956",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "guard/SKILL.md",
+    "sha": "a6c1230e297f4e5175d66d8aa70ee383b4923d79",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "codex/SKILL.md",
+    "sha": "b8aedb4f557f5e3ed9a765b9475893039ae5de13",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "learn/SKILL.md",
+    "sha": "de7b0ede8ac431f3891bbe94489479906ec6a438",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "retro/SKILL.md",
+    "sha": "93fa4b9742a9dc9a6c55e3db93726f7dafd4dea3",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "template/SKILL.md",
+    "sha": "50a4f9b104357d96361e257adb70454604cd15c0",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "ios-qa/SKILL.md",
+    "sha": "cdef10f193bc72d4619fe1a4f6a7a287435af85b",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "health/SKILL.md",
+    "sha": "9043a129882a38d5404c68a8634daa3ee5058cac",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "scrape/SKILL.md",
+    "sha": "4f5e8f45611c9db5d9b3adf929beab703d3f730a",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "canary/SKILL.md",
+    "sha": "e9c82c8951d51f5255a98eeb7b72368e0c955f8c",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "review/SKILL.md",
+    "sha": "c165b10cb5963b5c496d42af46fdc15e0a0eed0b",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "freeze/SKILL.md",
+    "sha": "da4b5100801234079968c374efa53d8b7f21f4e6",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "browse/SKILL.md",
+    "sha": "d53cd5d120f7372d6f50df60467234c203ef1f5e",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "captain/SKILL.md",
+    "sha": "f731133292d4af3f851e0fc0ae6a51b281074d27",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "careful/SKILL.md",
+    "sha": "f5c81f613838f1c82ab0fc507b4dd60e0459d2df",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "qa-only/SKILL.md",
+    "sha": "94def65cf08d5ffbf37b44678d90cc259c0f0411",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "diagram/SKILL.md",
+    "sha": "2172940db63402546954bd7609ea39ebe518fbb5",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "ios-fix/SKILL.md",
+    "sha": "88f344f9e5cb8b211c16d827bb42ccd1c6c0cc87",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/pdf/SKILL.md",
+    "sha": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "autoplan/SKILL.md",
+    "sha": "865a1fc296d71ea5002c0fc760fd4203e7fd51b1",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "skillify/SKILL.md",
+    "sha": "abb9089d86e9104345daf33996634e53e6dad04f",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "ios-sync/SKILL.md",
+    "sha": "4b822ca41b6afbcd49e9723b46141fc0d8d18f31",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "unfreeze/SKILL.md",
+    "sha": "5c86cd3aa1b3c962560424a444bfce88713d406c",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "ci-audit/SKILL.md",
+    "sha": "c0c97d19d0c9dc8f7e18f4e8037c520aa7bfc339",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "make-pdf/SKILL.md",
+    "sha": "02c8420a12741b888a9c996c22a2038ff603b412",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "ubicloud/SKILL.md",
+    "sha": "fc2d345d32c806d092f89be159ccb7c16854f5da",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/pptx/SKILL.md",
+    "sha": "6857031b6d9942039b9fe1871887910e8f5c5ff5",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/xlsx/SKILL.md",
+    "sha": "419ecd344b776826107eef93a9727af3772cb755",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/docx/SKILL.md",
+    "sha": "a95379e1bb058bbca8c51edbd30de4d31ae4785b",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "ios-clean/SKILL.md",
+    "sha": "957b803cf8748dd9bf80e0fe8fe0defae17e4d92",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "benchmark/SKILL.md",
+    "sha": "9a70531b062f58693b2eb284f1e7beee8596b597",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "eval-plan/SKILL.md",
+    "sha": "5c849be197bd243eedfb809b4fd5ab4e96d3b15f",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "modernize/SKILL.md",
+    "sha": "695aa5c9949b58520efd0dcb8db7b0037bf2310c",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "plan-tune/SKILL.md",
+    "sha": "8ba5f70a6af5be9607827fefddf81f6832a1dcd5",
+    "snippet": ""
+  },
+  {
+    "repo": "morluto/rea",
+    "path": ".agents/skills/reverse-engineer-anything/SKILL.md",
+    "sha": "8fd0d573d3a8b0d9713b204b66763d2d44306bb8",
+    "snippet": ""
+  },
+  {
+    "repo": "morluto/rea",
+    "path": ".agents/skills/rea-analysis-optimization/SKILL.md",
+    "sha": "e61f0faf733d0b93c4a944b294b359ce1620506c",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "pair-agent/SKILL.md",
+    "sha": "059a4c5dc28722ea6b4fe8e161bf0f8780665be5",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "design-html/SKILL.md",
+    "sha": "9190be72f2ef95376da42cb645865a36d6e0d7fc",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "write-skill/SKILL.md",
+    "sha": "5d1728ef0102c7ef94a05e1816e4c399cc7f0b2f",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "build-check/SKILL.md",
+    "sha": "ec28d2c6c3d294c9ac9ceb4dc7486a4eaac54750",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "sync-gbrain/SKILL.md",
+    "sha": "d6ddf7162888072c65eb5734ac76ff8b9847f4e9",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "setup-gbrain/SKILL.md",
+    "sha": "2acf3f4b9e02522819bd04a3b84ffa2d9e7da0dd",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "digital-twin/SKILL.md",
+    "sha": "2083b61cbe97c3e15e235b748f8f925f6ce3336c",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "design-taste/SKILL.md",
+    "sha": "e2b28bc2446a4c594b20d6a7a27420ed799ea224",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "devex-review/SKILL.md",
+    "sha": "516a3658e18c51d4dc9aa09d5943fc842a3ddcf8",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "context-save/SKILL.md",
+    "sha": "a9b12b006a28a08583de54a5d4bab61fa3122584",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "office-hours/SKILL.md",
+    "sha": "4049e33f8c39e248ada4f92b4a7e3cfc455118fc",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "setup-deploy/SKILL.md",
+    "sha": "77c8f0580d3b8581310167821c662c56e90641b9",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "design-motion/SKILL.md",
+    "sha": "d3f4b1dabdbebf7a4bcda1e181aa7cf7c78f2a8e",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "design-review/SKILL.md",
+    "sha": "50836c07c9eb88370c6ea70102763b38c772156b",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "gstack-upgrade/SKILL.md",
+    "sha": "b3b587adaae5499653ca26e0fdea06b3e2d1ba81",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "design-shotgun/SKILL.md",
+    "sha": "36d8dd58cd4980a35ec29e8618f2a8947f41f3dc",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "landing-report/SKILL.md",
+    "sha": "e509022edbbc66448fb5bbdeb7671b3f90332d32",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/claude-api/SKILL.md",
+    "sha": "7b446b48691ed450680cb45b3f48a53e40f037b4",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "context-restore/SKILL.md",
+    "sha": "1f9cc3ec7e527f97f2ff9bc4bd1159da459208d7",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "land-and-deploy/SKILL.md",
+    "sha": "55c9e3a70d86b79786ee4d50bf19b1e7653b843e",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "plan-ceo-review/SKILL.md",
+    "sha": "88918d15fcc5a79cb9d9de341a16b79b9f98c55c",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "runaway-stopper/SKILL.md",
+    "sha": "d00e6c6f5a4964eb8a05240af1a39b33a6780d59",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "plan-eng-review/SKILL.md",
+    "sha": "2316f90972fa031813603c8d2bdd92743aaec154",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/mcp-builder/SKILL.md",
+    "sha": "d61a9056202a0f8b2d064c896e62f415c45b1bf1",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "benchmark-models/SKILL.md",
+    "sha": "78763cf839bcc1c4d0080e9c4427ca890bc3846e",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "document-release/SKILL.md",
+    "sha": "51205d53b19ed4caafca9ffd7ee7677ad3cc5b0d",
+    "snippet": ""
+  },
+  {
+    "repo": "morluto/rea",
+    "path": ".cursor-plugin/skills/reverse-engineer-anything/SKILL.md",
+    "sha": "8fd0d573d3a8b0d9713b204b66763d2d44306bb8",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "document-generate/SKILL.md",
+    "sha": "01efd6623ab05b0cf8283d4c84d1d6cfbcf868ec",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "plan-devex-review/SKILL.md",
+    "sha": "a451473dcc5ef7ab15d82b352f2cb48aefb9a2cf",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "ios-design-review/SKILL.md",
+    "sha": "703144274a9f3d507e9c6720242b74968ed37e02",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "capy/skill/gstack/SKILL.md",
+    "sha": "e1457166b59313a72514710777729c4d858abd93",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/canvas-design/SKILL.md",
+    "sha": "9f63fee82de84cd4230e1d0e322247b61eb4c94c",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/theme-factory/SKILL.md",
+    "sha": "90dfceaf2ecdc191a4dcfb0069768a9560638998",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/skill-creator/SKILL.md",
+    "sha": "65b3a402dbd09b8e83f9d637c6b553875189085c",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/academy-guide/SKILL.md",
+    "sha": "cefeaeb20cc29a803af0335d7c7155b066d8770f",
+    "snippet": ""
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "path": "skills/ponytail/SKILL.md",
+    "sha": "d64edd32265ba21cbf5270158f04e97d96925f27",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "plan-design-review/SKILL.md",
+    "sha": "4c3a5e5862485148abca46cfca7055f1ac48a50b",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "deslop-shared-libs/SKILL.md",
+    "sha": "a5988668810021f95bf227e825e3f795d04a2bbd",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/webapp-testing/SKILL.md",
+    "sha": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/internal-comms/SKILL.md",
+    "sha": "56ea935b74f371bfeb4c7d3c19d5139df866e73b",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "design-consultation/SKILL.md",
+    "sha": "3718f00cb1f91d9ad9032744a51463ec92dcbfe6",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "open-gstack-browser/SKILL.md",
+    "sha": "4a62c811588baed9d13eed3dd7c067a250d50f6d",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/frontend-design/SKILL.md",
+    "sha": "a5333457c414d20d625f307df945842c0952ecc3",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/doc-coauthoring/SKILL.md",
+    "sha": "a5a69839ef4a161131d80b6daef10037a9686f4a",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/algorithmic-art/SKILL.md",
+    "sha": "634f6fa42e4e697fa6afd293acd7fb8246574876",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/brand-guidelines/SKILL.md",
+    "sha": "47c72c607bdb5dd81bdea5de2b5e4f3992a5fd59",
+    "snippet": ""
+  },
+  {
+    "repo": "garrytan/gstack",
+    "path": "setup-browser-cookies/SKILL.md",
+    "sha": "fa7dcabcdd2172f922ad4a9819df2821f648f2b4",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/discernment-nudge/SKILL.md",
+    "sha": "49ebbcad692ffdf70e518087468609a5c4ab9e22",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/slack-gif-creator/SKILL.md",
+    "sha": "16660d8ceb77af47986bba1c9176c2ff3f287a91",
+    "snippet": ""
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "path": "skills/ponytail-debt/SKILL.md",
+    "sha": "3124f520a65d2a4fa75a2f5db6225c38ebdb8620",
+    "snippet": ""
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "path": "skills/ponytail-help/SKILL.md",
+    "sha": "34fccb3ff542b3b8d4d131e6120a1812c9c4617a",
+    "snippet": ""
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "path": "skills/ponytail-gain/SKILL.md",
+    "sha": "1edff0e461fad6b671733ea6796aea9e417e266b",
+    "snippet": ""
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "path": "skills/ponytail-audit/SKILL.md",
+    "sha": "ff9a95480700600fe2664d2d0906a4d750b2da0b",
+    "snippet": ""
+  },
+  {
+    "repo": "DietrichGebert/ponytail",
+    "path": "skills/ponytail-review/SKILL.md",
+    "sha": "a50e3ac6ded6fccc9edae34ce37877bbce11e3fa",
+    "snippet": ""
+  },
+  {
+    "repo": "anthropics/skills",
+    "path": "skills/web-artifacts-builder/SKILL.md",
+    "sha": "8b39b19f259b4216ecb07574741dd8eaa9863a07",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/cro/SKILL.md",
+    "sha": "194df7e3b26a7ce523739053c06605cc22622a14",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/aso/SKILL.md",
+    "sha": "03f29428631056f44b5a9474523e380d13b47e5f",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/ads/SKILL.md",
+    "sha": "a7ae80cc89bcf8e0b212cf1d4d549e55cb716933",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/sms/SKILL.md",
+    "sha": "8d934d001cce76e48055cfb398325b89694454f5",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/image/SKILL.md",
+    "sha": "18c9006d071202364fa94c0765335c67b3a173d4",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/video/SKILL.md",
+    "sha": "72c85ba93dc63082c56a846f2975012bbb50421f",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/offers/SKILL.md",
+    "sha": "4733063b1b44e15f3ac32dde2a8103ed0e5058a6",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/popups/SKILL.md",
+    "sha": "700a3c5d3862ae234abfb7817bb58158a363a7ca",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/revops/SKILL.md",
+    "sha": "a0dccb48b95e630bbfcc853ee8967b9dab34309d",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/schema/SKILL.md",
+    "sha": "a152e5e59496740caf18ba0f0c74f4ef0e383c39",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/emails/SKILL.md",
+    "sha": "b749f992beeeb7cebfc2e798365c10bca476d171",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/signup/SKILL.md",
+    "sha": "1a507f48103480b344b2a31dd70a951b122d0904",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/ai-seo/SKILL.md",
+    "sha": "c069525980f3b6a69556762102fee0fe6c9e64da",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/events/SKILL.md",
+    "sha": "2918a03ed794cdab6eda7631c1a777d68673347d",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/social/SKILL.md",
+    "sha": "fd91ffb79223647a79043af7fdb5c8a859d7694d",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/launch/SKILL.md",
+    "sha": "f9b392c590f83b7bd839554798c3ae7f24aa37fe",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/pricing/SKILL.md",
+    "sha": "4d3e8cf4919fc174c3347b26234e3a25036d2580",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/paywalls/SKILL.md",
+    "sha": "8657cf7629334c4da577771aaf8ec858030a54b5",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/referrals/SKILL.md",
+    "sha": "eef4b57f69213999ebe75018efabe8f5e5fb5194",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/analytics/SKILL.md",
+    "sha": "a2cd5ad3b226542843f314fcad1dd58982e48c00",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/seo-audit/SKILL.md",
+    "sha": "5f64b2285a3a1e0e836d6e2acaf646503518c14d",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/cold-email/SKILL.md",
+    "sha": "65d3ac28decbf02cf7ae6b57ccdfa55222bf544b",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/ab-testing/SKILL.md",
+    "sha": "ca458508b02ae91f6dd2f724ac0095eafa0e2996",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/free-tools/SKILL.md",
+    "sha": "cfef9eaf83f07b1ace96f9e8726399703ad24e56",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/onboarding/SKILL.md",
+    "sha": "0036459178866079bcc793f0f85f82ebf99387f4",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/attribution/SKILL.md",
+    "sha": "aaaa6d3b71f497e4e9c5a37bf5a6e9bea87e7d76",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/ad-creative/SKILL.md",
+    "sha": "eda0dc15f00051b07b9cfc0dd2e5ad330a212961",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/copywriting/SKILL.md",
+    "sha": "d70d0b8855f2dc1ed06b9d72a373cdc448ed4e8e",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/prospecting/SKILL.md",
+    "sha": "aa3ada99c3f3c0006e100c221a47c3da05d5be36",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/competitors/SKILL.md",
+    "sha": "899b033eca617338856ed15b819986376325f51e",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/copy-editing/SKILL.md",
+    "sha": "2065709be9c2571fc34ad79a0f453fb040d8c1c0",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/co-marketing/SKILL.md",
+    "sha": "9697a3aa43fca633d789774b76baad6018e2ac7f",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/lead-magnets/SKILL.md",
+    "sha": "29f0c9921534fb37d79422b7bd79173979adedb7",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/link-building/SKILL.md",
+    "sha": "7fe2954615edd599f1455c02978cb94433b98cb4",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/esm/SKILL.md",
+    "sha": "378c008e0cee28ce8445cced64ded88e98679d0b",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/marketing-plan/SKILL.md",
+    "sha": "89736b6e966f506007c887dc47e52b98c54d05b5",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/bids/SKILL.md",
+    "sha": "0436279f5822fa8b5fec1a137eca4bbcdb6aec32",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/dask/SKILL.md",
+    "sha": "db2f8e7b31a219cb40ea2af2d56cfa4e4f6b3072",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pymc/SKILL.md",
+    "sha": "7fe1b3f1942fe27962162ab13193aa47dbce48b9",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/vaex/SKILL.md",
+    "sha": "58cccd31b9a162b204528a711f92efa3a5c4b796",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/aeon/SKILL.md",
+    "sha": "2a08747d404a77c7dd7d46ce3e3688d998f36882",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/cirq/SKILL.md",
+    "sha": "d83e8bfeb78ba10828f4327c629b41f357b573fc",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/shap/SKILL.md",
+    "sha": "b04b316bc8871705dbbaef72f5f3f88c2972df1f",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/gget/SKILL.md",
+    "sha": "c6a98857462d7df4f5e2fea1cf7e26c99a713464",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/marketing-loops/SKILL.md",
+    "sha": "245ff38a155371c41cce935198b0d4d2e80d5082",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/marketing-ideas/SKILL.md",
+    "sha": "9a92873fa727672af794eb268a28a401ac3f79fb",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pymoo/SKILL.md",
+    "sha": "d9ed51c8b5f129393c43383b03ba993ec96ea2c4",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/sympy/SKILL.md",
+    "sha": "6eb0e837c3cf88c0b1a8107cfba3cbd18557d9e6",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/rdkit/SKILL.md",
+    "sha": "c5cd692e59278038cc633b114ca41e5dacdc7d6b",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/qutip/SKILL.md",
+    "sha": "ae87536eb5e90c26d1e848cfad1f2b277c454c49",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/gtars/SKILL.md",
+    "sha": "a6514dff05372acf9fd56ce14ec40c7cdf11e01b",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/arbor/SKILL.md",
+    "sha": "2625b4351b6380d6398a43752c280d70d560d0fe",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pysam/SKILL.md",
+    "sha": "d3f6d6e5383890c3c43d8aabcd5074fcde4de087",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pytdc/SKILL.md",
+    "sha": "702017b5bcb831349af598fb75c93450aa20bb74",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/simpy/SKILL.md",
+    "sha": "951601caa5bc475d2e3eadc3f2c11e2eaf59ed0c",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/rowan/SKILL.md",
+    "sha": "b4e30e57a1a5f22f4ea9ec2b90751afcf522207b",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/modal/SKILL.md",
+    "sha": "75474c9ebd8c4db8e5871fba8cb477130142216a",
+    "snippet": ""
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "path": "skills/animate/SKILL.md",
+    "sha": "69338805e0ea1c77d6f4c1987d516f46b1657819",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/sales-enablement/SKILL.md",
+    "sha": "9bd5c6e78c8656cf900f69d302035cb5f8f0ef97",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/programmatic-seo/SKILL.md",
+    "sha": "09a87f78a6f86e30a4333a7f7623425588b13961",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/churn-prevention/SKILL.md",
+    "sha": "7ba340c10a5301fb544dbc8d163afba569e7ef50",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/public-relations/SKILL.md",
+    "sha": "e3d2e5f480f90213916ae74c7d1fddf5d10ec609",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/content-strategy/SKILL.md",
+    "sha": "61a9c7ad6dd9ec215d28f8bfe72820ab3f6a1023",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/polars/SKILL.md",
+    "sha": "b72f1b0e334d889023f5524b99379ebe0f9821f1",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pathml/SKILL.md",
+    "sha": "b110c57d59bc9dcb89880f5d554bf8dd3b01e758",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/scvelo/SKILL.md",
+    "sha": "c9c905d10529ff69fb547a0302c00cb16453e140",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/depmap/SKILL.md",
+    "sha": "646ee21e9c87d217cf199a139e9851a5b176da19",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/matlab/SKILL.md",
+    "sha": "7d521444a2b94ff43e3fc32fcb78e023915c658e",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/fictiv/SKILL.md",
+    "sha": "5fc90aaaccaf6804578685bb5b131c46b09b84e0",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pybamm/SKILL.md",
+    "sha": "65a59a45863c4b44235430ee147de14b34320313",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/geniml/SKILL.md",
+    "sha": "ddfa31aaa72764cf6cc3c5dec62f927ef974bcbf",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/relion/SKILL.md",
+    "sha": "c1fde2308f0662dfd1e2e09c0f827ff44abeb5cd",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/flowio/SKILL.md",
+    "sha": "6cbf727e8d05c422d94a07df7613149941b1dc86",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/mageck/SKILL.md",
+    "sha": "ee44ab1545ed6d81bec2afd46b7b978817d47f49",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/scanpy/SKILL.md",
+    "sha": "8c071306c10ebaf6b23da5d4fbacdaa597e5c8a8",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/qiskit/SKILL.md",
+    "sha": "7784f0a19c9e04e5d2671a73be0d94ac7d5f8fdf",
+    "snippet": ""
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "path": "skills/ask-emil/SKILL.md",
+    "sha": "72760b1959da61d9fceb3b2ac9a2e11d14af5604",
+    "snippet": ""
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "path": "skills/break-ui/SKILL.md",
+    "sha": "52be42ffb02f252e889b8ac3a45b97d9f7a0c36c",
+    "snippet": ""
+  },
+  {
+    "repo": "emilkowalski/skills",
+    "path": "skills/gestures/SKILL.md",
+    "sha": "94c0e891ff6dc4479eca3c5582b34b6d591d76dd",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/customer-research/SKILL.md",
+    "sha": "6fb68214bda721ddeff6a63266ce6d0ceaddefc9",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/product-marketing/SKILL.md",
+    "sha": "a8197bddb8739b62c0e35504207d2565396d3915",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/site-architecture/SKILL.md",
+    "sha": "870d187c42ab3c5d748fcae46284583e62ad0dfe",
+    "snippet": ""
+  },
+  {
+    "repo": "coreyhaines31/marketingskills",
+    "path": "skills/marketing-council/SKILL.md",
+    "sha": "7eaa2784134a471c4b36946fdf869c2b0bb3013f",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/flowkit/SKILL.md",
+    "sha": "29d2f2488ea9ec16b3bb8919432d636c5bb4290a",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/onekgpd/SKILL.md",
+    "sha": "2045502f2be029cf9da32efbb284acde3a117925",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/medchem/SKILL.md",
+    "sha": "fd722ce76900260947707428339841d8a10fcd08",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/seaborn/SKILL.md",
+    "sha": "89aafe0b2b051e017f7340b76c57e37b1d39de0a",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/astropy/SKILL.md",
+    "sha": "4fea5000c63c3b2c4884c070a63f16eb85f13f66",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/primekg/SKILL.md",
+    "sha": "f49ba0af63deca43653d1e6d3e0c4c39d965fa7c",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/pydicom/SKILL.md",
+    "sha": "0838076f751c64e4669a3d5e3ab5b94847e36e58",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/datalad/SKILL.md",
+    "sha": "7f54f85b7bedc05794a704c0ebc90683cc41b5f1",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/lamindb/SKILL.md",
+    "sha": "5ce539ad18332aa2a12e5a136d4cd921e1a3bab6",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/datamol/SKILL.md",
+    "sha": "4dfa8686f63bdc9492dc94a56476ddd95a0c3da2",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/molfeat/SKILL.md",
+    "sha": "8bb82b9f85afcc2343ebffc10b93cb51ce3cbf01",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/cobrapy/SKILL.md",
+    "sha": "fe0f307cde6f81f4a263d5ed998265f60e94fe4c",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/cantera/SKILL.md",
+    "sha": "8c004860ef2cdf04ed4e43d654a134a1ec57b68a",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/nmrglue/SKILL.md",
+    "sha": "87c142a5b98e4fca3a82b75bdd08a4577382aa92",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/openpiv/SKILL.md",
+    "sha": "a90338bcef844441101889530224d1d57ec61e8d",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/matchms/SKILL.md",
+    "sha": "8afbc206522754c9d4dc7663ae20f8109e759fd7",
+    "snippet": ""
+  },
+  {
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "path": "skills/anndata/SKILL.md",
+    "sha": "c07814b8785967d62a172692fb5d3a948c3bb12e",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/jq/SKILL.md",
+    "sha": "9efc05d77121d467e9a9e705f0936f8975c8bd33",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/lex/SKILL.md",
+    "sha": "fc6671596f883ea4476a3c2d24101fddb442cbd9",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/cro/SKILL.md",
+    "sha": "638582aa5e8d3d83238a1ba3854f1ee85821b24e",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/qrx/SKILL.md",
+    "sha": "e2fe49eec6b169553bb345f0696eef63cd6fb626",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/e2e/SKILL.md",
+    "sha": "acf1342e06e7e235bb0c3b6b806ae83964895346",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/odw/SKILL.md",
+    "sha": "552ad268e3b00a1edc04958b38828ee18a1a223e",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/a2a/SKILL.md",
+    "sha": "a3e0e3647ad08bb3a6f7370b441a0645a2319e9d",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/tdd/SKILL.md",
+    "sha": "3bc5e72d88f18d26bb69a5a25d15bf9e998407f4",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/a4a/SKILL.md",
+    "sha": "3be3cc0fa57e6ffba0c542dc56d427cf214dba64",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/seo/SKILL.md",
+    "sha": "b7e3191875e7d9a014d081fc7b8b58954beaec61",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/007/SKILL.md",
+    "sha": "a45f30911ca1c5485d25448b35cee76bfb164838",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/wgm/SKILL.md",
+    "sha": "c6653118df19782ffd7e88da3007a940363354e4",
+    "snippet": ""
+  },
+  {
+    "repo": "github/awesome-copilot",
+    "path": "skills/prd/SKILL.md",
+    "sha": "b19e77a252c14eed2b8fd1b506aa100fa2010fb3",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/hono/SKILL.md",
+    "sha": "4bc2708a5e616c3211fd9a1b9831975325892408",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/perq/SKILL.md",
+    "sha": "fb044f9c45b2a5c30f89f4a9cb5303841e427dac",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/tmux/SKILL.md",
+    "sha": "20f1e104dc4976ee95b55f0fa3bf75c8ebd8a557",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/treg/SKILL.md",
+    "sha": "59da1275c7e5a4c5e8a64b3fdacc95e0323e9364",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/lore/SKILL.md",
+    "sha": "b7c70c9e2386c4c10449a2d187991ed3789a4c43",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/post/SKILL.md",
+    "sha": "4769bea35d2ab0573089dd877409fb49ad79c6cd",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/cirq/SKILL.md",
+    "sha": "15f214ca4e81dc3afd250104093de36861ca1384",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/nika/SKILL.md",
+    "sha": "7e89d559f70e1b45578438e48a3d9996c9033fd5",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/moyu/SKILL.md",
+    "sha": "78163babff2404b4c7a17676397c47d7b9d0bb2c",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/cmux/SKILL.md",
+    "sha": "ffdcea8d4e2ae650c77117ca4e43768157b4a392",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/adhx/SKILL.md",
+    "sha": "aa1068dcc8cb2a0e174b3b5c9cf4f8a1c74a8eee",
+    "snippet": ""
+  },
+  {
+    "repo": "virgiliojr94/book-to-skill",
+    "path": "SKILL.md",
+    "sha": "cdeaeecb66e085bfc6a4ecc3dfc16a873e87ba92",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/krexa/SKILL.md",
+    "sha": "c817303f7ae2baf98b3edb605657ad07b6ba9a55",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/looot/SKILL.md",
+    "sha": "e80912243e9ab1fdc05ea2fb4616d37f02c0719c",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/build/SKILL.md",
+    "sha": "4820dd505bf9b785549b205b6d8e132b808a127a",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/figma/SKILL.md",
+    "sha": "b8003239a166ea39416dd24f0b99ddc2fb686cb9",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/axonx/SKILL.md",
+    "sha": "ae2a320e36a3430ab3e6bcc28c23ad794c6f8d3b",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/shark/SKILL.md",
+    "sha": "2e3a7eeac0dc4897773f924d7ad2d4b6718a160e",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/assay/SKILL.md",
+    "sha": "1ec87d30d7557bb826617ca059d2667004517b9a",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/sympy/SKILL.md",
+    "sha": "0e7995ee57a13bbdfe0e1e7c94f51a6d943832e2",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/astro/SKILL.md",
+    "sha": "bcf50c06751418c0779e7c6e87632419b1f97caf",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/redis/SKILL.md",
+    "sha": "b9a4ff61793a6b17140001ceb52457271787cac4",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/court/SKILL.md",
+    "sha": "2d5b1ebc0983fcb8c7d3767672fd99732410f20c",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/ai-ml/SKILL.md",
+    "sha": "5022d85f86af1c8e3ac163e28ebece165691d349",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/zambo/SKILL.md",
+    "sha": "fb6a0c3c0ebe366d0ac94fffaf0ee176a4806d77",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/webly/SKILL.md",
+    "sha": "d1f2c1a6d38beebdd0dc71de7e3056dbb508ea2f",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/daily/SKILL.md",
+    "sha": "5c4a8eacdeff204e8ce5fcfa094abcceeb70d69d",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/mysql/SKILL.md",
+    "sha": "662fb0b77cd1207765c28c94446661fd3f792d30",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/ditto/SKILL.md",
+    "sha": "0914cf400bcd1a9644fc50d48c1739baf9b4248d",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/ai-md/SKILL.md",
+    "sha": "8a4b803c456231f0c9adbb651758da523aacd02b",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/loopy/SKILL.md",
+    "sha": "e112cc39454a9c315213783316d46e1f877ef534",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/teach/SKILL.md",
+    "sha": "91fc36fa2bf10f319ff4804e82a7b0f2bd1b2082",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/diary/SKILL.md",
+    "sha": "590f48c03f0114a82831615e18111f2192aa8126",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/vexor/SKILL.md",
+    "sha": "98cb779ff4712a253c43ca9e8d75d9f15cb8dc0d",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/axiom/SKILL.md",
+    "sha": "3c04f16fe6ca54671d3445078f7d3fbd9c81de44",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/maxia/SKILL.md",
+    "sha": "2ec76c330a9bc09dc9ea28bcbb18da6c9f64dc1c",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/short/SKILL.md",
+    "sha": "5363ed09e0127864250437675af8e301ef25e52a",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/break/SKILL.md",
+    "sha": "fafee90a09c9df3c3cdfd93df3ca01c8c3a03e43",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/learn/SKILL.md",
+    "sha": "35e50a46a72ee5d628aaa98207311b305f77882e",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/c-pro/SKILL.md",
+    "sha": "62620b133f7b2bc3fdd905622689400374c9333a",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/speed/SKILL.md",
+    "sha": "388b52afa302a5bc907816b4f6fc5e245eb36e19",
+    "snippet": ""
+  },
+  {
+    "repo": "github/awesome-copilot",
+    "path": "skills/vcpkg/SKILL.md",
+    "sha": "6b1d42dc4a68a158a06ffb202422636504326ea6",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/beatra/SKILL.md",
+    "sha": "9cd8e9eaf0269aca657017d78f2bbe46e9760fe0",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/issues/SKILL.md",
+    "sha": "68ddef8f95fd8bc6463575d95d3c7ab133c1cfde",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/renhua/SKILL.md",
+    "sha": "43a952af7b181daf5385338f0435746ad3c8d4e0",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/sdk-dx/SKILL.md",
+    "sha": "b58b39e00f2379e816eea9f276416c75216b7d85",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/offers/SKILL.md",
+    "sha": "94f25888a6ff4839074485755c79b4bc21fb0389",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/linkdr/SKILL.md",
+    "sha": "017d036ec55efaa9a38f4ac2d63bd559d253a511",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/polars/SKILL.md",
+    "sha": "a862703cfe17ef62ee6ef4c06e739648fe40be24",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/revops/SKILL.md",
+    "sha": "1905b118e48baf1b6870b9f581ca6ae1d4e025d9",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/hf-cli/SKILL.md",
+    "sha": "cdef08128a9a9122790387c9e84af8e62a4f7b3b",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/imagen/SKILL.md",
+    "sha": "8b37a83345e8ae41b3b179d9b996a22bc9ff5157",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/convex/SKILL.md",
+    "sha": "45f8eccb2bc026f2cadcb6f8a61c956fc19e531f",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/github/SKILL.md",
+    "sha": "b7f2d84c2f15214d1f1f0198895b14b0f3158a5a",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/crewai/SKILL.md",
+    "sha": "c157defda685744d666d99b7a7a977852c694509",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/scanpy/SKILL.md",
+    "sha": "265eaca174d3752736c99979842b29984bf75f81",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/shadcn/SKILL.md",
+    "sha": "1838849413ff9b1d6a9ce6afe80eb99a91515bae",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/netapi/SKILL.md",
+    "sha": "87dfca493f75400ac6658c16d513a79d8b85b76b",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/podman/SKILL.md",
+    "sha": "fcd4c3c1a429909d960775fb09b971b9f0641a3d",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/hf-mcp/SKILL.md",
+    "sha": "41b20f71fdb9ed1d0a9f683a325be498db6b9ccb",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/aws-s3/SKILL.md",
+    "sha": "e36bd31638405418017c8b00fc7d3a819963a95a",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/plotly/SKILL.md",
+    "sha": "fc682eabcda5b67a46d484cbd51d8ca664295fe4",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/jobgpt/SKILL.md",
+    "sha": "a0c44c0206c0f39f61af839bc5f8369db7951285",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/hr-pro/SKILL.md",
+    "sha": "c6d73a2a14f7f3e55ce6f73fb493bd924cf5db81",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/unslop/SKILL.md",
+    "sha": "9b38320a0c0b3ac5f3b4234e644304fd8a4f792c",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/unship/SKILL.md",
+    "sha": "b54daf3227402946f3c9bea7de89aacbff6f2ff8",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/qiskit/SKILL.md",
+    "sha": "e45d4886de3ee1228f8c259014b2c6453d53f896",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/satori/SKILL.md",
+    "sha": "cd7328cbcb35332118649df7aab65333c2fd5739",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/hf-mem/SKILL.md",
+    "sha": "07fedf18fb1dc9692016d0df3c1306458a8d22a2",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/ot-ics/SKILL.md",
+    "sha": "f664b4323ebf90b95584183abc3143f8f9374019",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/vizcom/SKILL.md",
+    "sha": "81fef4420a76f290d3eda2caacc0b60663191227",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/mobbin/SKILL.md",
+    "sha": "41a64c945a3592f286c4a571a574d110afdbc57d",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/ai-seo/SKILL.md",
+    "sha": "a568205654703e8b4852969d9fde06bd3ff89cb3",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/yes-md/SKILL.md",
+    "sha": "de21cf859d017b26e94e9a47f2b465d27b497b9f",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/kaizen/SKILL.md",
+    "sha": "7bc902778d8b57d027506b361eef87c070dfff14",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/to-prd/SKILL.md",
+    "sha": "73ccf26bc2b31c063a8526a21935e5230c04470a",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/triage/SKILL.md",
+    "sha": "db2d47d5fc3ccd5aa63bac7f8524455596f6808f",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/readme/SKILL.md",
+    "sha": "e6f4bd02e5812d9f39804e7f5ea2ca0aa0776fe0",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/taasky/SKILL.md",
+    "sha": "bc996f06cf3213e389f8497505a6869e409c2376",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/ponder/SKILL.md",
+    "sha": "08b26a1fd049b11c2be2771598e2ce89a4a5f32b",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/faf-go/SKILL.md",
+    "sha": "9194c8be90662a1a5a287628bd027a658bf7203b",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/commit/SKILL.md",
+    "sha": "b08e53c53c14597a907d8b5f16ad7a0696fbce99",
+    "snippet": ""
+  },
+  {
+    "repo": "sickn33/agentic-awesome-skills",
+    "path": "skills/obsess/SKILL.md",
+    "sha": "0bd867c16ee4f55902b9fad062713088ecf894a5",
+    "snippet": ""
+  },
+  {
+    "repo": "github/awesome-copilot",
+    "path": "skills/ponder/SKILL.md",
+    "sha": "0b4c3aab48e9abe7e09ffe259ad590a5bb47a125",
+    "snippet": ""
+  },
+  {
+    "repo": "github/awesome-copilot",
+    "path": "skills/drawio/SKILL.md",
+    "sha": "d3fe012ab2afd1cb3dfd852f8e0227ac0011782f",
+    "snippet": ""
+  },
+  {
+    "repo": "github/awesome-copilot",
+    "path": "skills/aspire/SKILL.md",
+    "sha": "937dffae63ecab45621d69dbe5686878096f645e",
+    "snippet": ""
+  },
+  {
+    "repo": "github/awesome-copilot",
+    "path": "skills/codeql/SKILL.md",
+    "sha": "672075bba4c545159af38b511b2a1ecb28101ea9",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/trae-skill-aitoearn/SKILL.md",
+    "sha": "1e7172ba0c0c26b5b6c6ba8d634fc4887ffaff9c",
+    "snippet": ""
+  },
+  {
+    "repo": "alchaincyf/huashu-design",
+    "path": "SKILL.md",
+    "sha": "236a40a455dccc4f36228955a76279fed187cb6e",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/doubao-skill-aitoearn/SKILL.md",
+    "sha": "2dcf9035819597881e0f91ee75287254efa6114f",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "loop-library/SKILL.md",
+    "sha": "2783d4ad623e77a3e6c0c7d935aa79ea6399997b",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/qwen-skill-aitoearn/aitoearn/SKILL.md",
+    "sha": "d7525d80bba3a69a402c474a29fb91d5acaedb6a",
+    "snippet": ""
+  },
+  {
+    "repo": "topoteretes/cognee",
+    "path": "cognee/skill.md",
+    "sha": "dbf24b33ff551179b664a9da8a0583eac6a8f92e",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/tc/SKILL.md",
+    "sha": "12f4e1a936b32578173e1fba0cffb93d1b6e265a",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "research/deepread/SKILL.md",
+    "sha": "2eeb128f82ea3ffee2381f462736a097259d9846",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/prd/SKILL.md",
+    "sha": "a8c3f80c3f3d116fe870e16730e5827e7d795508",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/tdd/SKILL.md",
+    "sha": "67f0618040fdfc4fccd7c76934ff3d9e0ac89d1b",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/okr/SKILL.md",
+    "sha": "60efbe552cafbb4ce456ed2341b1d8f290930f2c",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/rice/SKILL.md",
+    "sha": "3bc94228539b813192db876ff93abeee874bbb08",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/retro/SKILL.md",
+    "sha": "f325d2e0ede478376c714ffbaf1d481544b4467b",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/hivemind/SKILL.md",
+    "sha": "0e68de3ca777b1ab5c6dbc254895931c3458781a",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "productivity/monetize/SKILL.md",
+    "sha": "b8d5792e5fe6a092d6924a36ea3c05c4e04bf204",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/cs-aeo/SKILL.md",
+    "sha": "783b2be77793bd70275850f15ed2398fcba9985e",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/persona/SKILL.md",
+    "sha": "37ef9ca85ab977bf620839cf5f1a913bb1538134",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/minimalist/SKILL.md",
+    "sha": "293bb98a37c42a90f1647d5ba340e4e46339f416",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/strict-api/SKILL.md",
+    "sha": "ffe7827c2a1093b4e027e669c79095105407b3bb",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/figure-view/SKILL.md",
+    "sha": "d565a94bdebba5071c5503cb3444a5522c3898b3",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/pipeline/SKILL.md",
+    "sha": "f8c0a1ba08db8e27f7dbc1b9ca3fb624121a8e9e",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/wiki-log/SKILL.md",
+    "sha": "f71d4db26f375ca142c40a8ae48e6e87869d1bd1",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/dsh-plugin-aitoearn/skills/aitoearn/SKILL.md",
+    "sha": "d3da48e6b37298ba4740be7be9076bd93a68e927",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/wiki-lint/SKILL.md",
+    "sha": "6a69eb18ca025f3331108297e5a09ddfad8e6f58",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/changelog/SKILL.md",
+    "sha": "775d3a52e1a95a8f4826e3502e71c03f956ede6c",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/wiki-init/SKILL.md",
+    "sha": "1f88611dd4b52971e529f54680ecfefe1fbd6ee4",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/tech-debt/SKILL.md",
+    "sha": "278953ad8e64c635e771e1a013dcf247d1570001",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "project/aitoearn-backend/.agents/skills/tdd/SKILL.md",
+    "sha": "7a989411eb3c4d0879cb33b2d7d05831add27b84",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/wiki-query/SKILL.md",
+    "sha": "4133c1f94fde28c45f64175338efb83c248e93bb",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/cs-webinar/SKILL.md",
+    "sha": "39f0b9032fa3d6e5e4f7016546ff4a01eac25513",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/readme-polish/SKILL.md",
+    "sha": "6d549d39d67d61b3a7352079bba855fe5973d256",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/user-story/SKILL.md",
+    "sha": "30a32fd57522354346a5cf39a494abac8d61e291",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/slo-design/SKILL.md",
+    "sha": "fb493ccb86a46ebd05022b8b08ca625197b57a76",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/codex-plugin-aitoearn/skills/aitoearn/SKILL.md",
+    "sha": "a23324cfd0b1ac568debee07e6fc68a53b2c37c9",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/startup-cto/SKILL.md",
+    "sha": "e5414fd1576fd529e70d763aabec77fc965d7e62",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/saas-health/SKILL.md",
+    "sha": "ea855c6b217d660a6aed78c7d3a9f789365d2ff9",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/boost-asio-pro/SKILL.md",
+    "sha": "3279a1a7b214e98d6613a79a9ec8a713e924c4eb",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "video/skills/video-conform/SKILL.md",
+    "sha": "bc917a226c49955753f70123aa5a126144aa9970",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/wiki-ingest/SKILL.md",
+    "sha": "addbab0bad01df613187f68bb55e3ff0a5c618db",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "marketing-skill/skills/aeo/SKILL.md",
+    "sha": "2ab9f23a68f2ea80dbfb184517f7c52b14b9a183",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/seo-auditor/SKILL.md",
+    "sha": "dc33ba3dabe68d3f5afc569288a7e7e1322107cd",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/sprint-plan/SKILL.md",
+    "sha": "ab487f766ac801561467a28e73d4ede6ded86429",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/claude-plugin-aitoearn/skills/aitoearn/SKILL.md",
+    "sha": "f51b6d6ca1fae34977c97ed227c8dcb239bbbf98",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/finance-lead/SKILL.md",
+    "sha": "ef9ff63aed03e48c7677b938465d56b60ebb1056",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "c-level-agents/skills/brief/SKILL.md",
+    "sha": "3a68cd327a2db60587c2ff5a79d0ba5dfb6249ce",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/solo-founder/SKILL.md",
+    "sha": "148ad60554fa50782913a77114a49b5e541e8cd8",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "video/skills/video-director/SKILL.md",
+    "sha": "40e285c3d1f312834f3f20739c7de8cdf96a63a4",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "commercial/skills/deal-desk/SKILL.md",
+    "sha": "2ece49064a85e1d8a4f15c23aa8aecd4dceecc52",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "research/pulse/skills/pulse/SKILL.md",
+    "sha": "a8f857499ff6dfced4ff5e5fd335751a31a9a018",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/flag-cleanup/SKILL.md",
+    "sha": "f791e526a3e74de81ef41b152378a2e82a532699",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/plugin-audit/SKILL.md",
+    "sha": "21b7cbae86bce6e64174846a9383ccc9d39b3e03",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "productivity/swedish-mentor/SKILL.md",
+    "sha": "df4c199986614b846408fd258ef22a0784ad86e0",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "video/skills/video-animatic/SKILL.md",
+    "sha": "55e887234ceae4e2274430dd4e176173c619abaf",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-chat/SKILL.md",
+    "sha": "5eaca50c31af372a445d0322948078d2224949f5",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-keep/SKILL.md",
+    "sha": "8c2d0bf4ea5ad2e47b7d2f518eba41b4db03cda3",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-docs/SKILL.md",
+    "sha": "f51b195031ea0b0d1b26cb548b1c5c1cdb82166f",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-meet/SKILL.md",
+    "sha": "6959c2bde41ff60495de7016f44f975c8b159b53",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/doubao-skill-aitoearn/skills/image-edit/SKILL.md",
+    "sha": "51b3495b079cbba7fa7439af362df3526e265bb3",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "project/aitoearn-backend/.agents/skills/triage/SKILL.md",
+    "sha": "3dee68f977ebab5d25a421f9d1f9ac1b56e0b7d7",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "project/aitoearn-backend/.agents/skills/to-prd/SKILL.md",
+    "sha": "47a01d4e63cb4ba5b1ab020fd7efe6ab2a2c1d69",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "project/aitoearn-web/.agents/skills/impeccable/SKILL.md",
+    "sha": "ad618f6bcd2944dbbc82a0a3a783d41307587e3b",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/sprint-health/SKILL.md",
+    "sha": "0b29a5c473cfe2b53b25919baadb2454916fa317",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "c-level-agents/skills/decide/SKILL.md",
+    "sha": "adf1f42a2de2b924c75a2b01e1d51d8e82f9bb29",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "c-level-agents/skills/freeze/SKILL.md",
+    "sha": "94a63e2bf9f1060cf959fd52616472b6a591d241",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/skills/self-eval/SKILL.md",
+    "sha": "19069b988981ea1081d068b9be4e2dc6b7037c63",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/skills/ship-gate/SKILL.md",
+    "sha": "1b25f64942f9297c27cc713b5396d7122c524fdd",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-drive/SKILL.md",
+    "sha": "d4debbdb084c25e4b24b414fc817bdd0a8ba36ff",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-forms/SKILL.md",
+    "sha": "3a11a94e9e720a5d64cbe417413c2609f9fcdc94",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-gmail/SKILL.md",
+    "sha": "3423770e6e31c13e1f1ec2ecfa81dc911e9428ae",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-tasks/SKILL.md",
+    "sha": "da4b44d118cee06c9d7f1bb679327b7248dabc1c",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/qwenwork-plugin-aitoearn/skills/aitoearn/SKILL.md",
+    "sha": "b96a2d305c76ac4e24d81f0b93142fcffc0410fd",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "project/aitoearn-web/.agents/skills/taste-skill/SKILL.md",
+    "sha": "b72132fcd466da605623ffe96e370b3991fc5285",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/claude-plugin-aitoearn/skills/image-edit/SKILL.md",
+    "sha": "634b9f1245471e2f0ab6725e955f94bcb1fbb322",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "project/aitoearn-backend/.agents/skills/caveman/SKILL.md",
+    "sha": "85770a38992a7c74d2b3467b03fe5bd4b1287fe6",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "project/aitoearn-backend/.agents/skills/handoff/SKILL.md",
+    "sha": "28bfb3ab133fe58fd6da8a2a13b3ed2450a2f8b2",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/karpathy-check/SKILL.md",
+    "sha": "21b183de244d4b88325c1267a5f2bf7949187299",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "finance/skills/stock-analysis/SKILL.md",
+    "sha": "67202e08808ac6324504d6fa1ac1692738de8766",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "video/skills/video-beat-board/SKILL.md",
+    "sha": "e88bc1c51cefbe00728412e53163522e73d733d5",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "engineering/skills/tc-tracker/SKILL.md",
+    "sha": "9f1d752a8bff00fe5260be05c07723a977fec6b1",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "c-level-agents/skills/execute/SKILL.md",
+    "sha": "7c22d16ecb345cf6556e30ec0e15d8e016a7d061",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "research/grants/skills/grants/SKILL.md",
+    "sha": "b9eb56602d6a6107a8173e1e54fec9021cbd319e",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/cs-cto-advisor/SKILL.md",
+    "sha": "ee73dac59fcf4f3f20d506c11cd048d34b9f670b",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "product-team/skills/design-qa/SKILL.md",
+    "sha": "fa7adfef6b6fa705e71ef8ed865ced2e15f58a9f",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/operator-audit/SKILL.md",
+    "sha": "8eeb8c420b3176f7435fd1327327107a1da248b7",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/cs-ceo-advisor/SKILL.md",
+    "sha": "cef89601bef52538c083828d58de0b15dc0978c7",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "c-level-agents/skills/onboard/SKILL.md",
+    "sha": "bbef24430d0bd09d5aa01f3c1ae9fbfdc15258c5",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/cs-wiki-linter/SKILL.md",
+    "sha": "325d908b6f23af91e8d0c354d4b4032f1173666a",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "finance/skills/finance-skills/SKILL.md",
+    "sha": "c5bef116b94b129e6d2845581ab8387b38f84dfe",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "agent-launcher/skills/wrap-up/SKILL.md",
+    "sha": "79beadfba2b07ea25a0bc36eeaecb02a375b44e3",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": ".gemini/skills/project-health/SKILL.md",
+    "sha": "0f86103e82f321e325b29994b59922a9479071ae",
+    "snippet": ""
+  },
+  {
+    "repo": "alirezarezvani/claude-skills",
+    "path": "research/patent/skills/patent/SKILL.md",
+    "sha": "a2023091f8a181929807a460f9a73a9e3758366f",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-people/SKILL.md",
+    "sha": "06527a73a3e65ca66be80c5d021e527c62522840",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-slides/SKILL.md",
+    "sha": "afa06f97aead328589cc0a03d9f7f44746636f08",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-events/SKILL.md",
+    "sha": "e72f5124ae76e314cce75ee15b3b86b8ba9ea497",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-script/SKILL.md",
+    "sha": "e7e288aafd0696d46bc7cbbeb1943766512653b8",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-shared/SKILL.md",
+    "sha": "dc6a322373614b404068c5ac8ebc32b73e91cc0d",
+    "snippet": ""
+  },
+  {
+    "repo": "googleworkspace/cli",
+    "path": "skills/gws-sheets/SKILL.md",
+    "sha": "d713253dbd00de9a8bcaa8859f936f21eb156c41",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "project/aitoearn-backend/.agents/skills/diagnose/SKILL.md",
+    "sha": "ed55bda2fdb0d690ea3b80a1cf28bf848c5ad2b5",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "project/aitoearn-backend/.agents/skills/zoom-out/SKILL.md",
+    "sha": "1e7a5dc728fed0a85a28c9dfb6e78ce5a81da7db",
+    "snippet": ""
+  },
+  {
+    "repo": "yikart/AiToEarn",
+    "path": "skills/trae-skill-aitoearn/references/image-edit/SKILL.md",
+    "sha": "51b3495b079cbba7fa7439af362df3526e265bb3",
+    "snippet": ""
+  },
+  {
+    "repo": "titanwings/distilly",
+    "path": "SKILL.md",
+    "sha": "d2a76e7a9475d870fbce3e4abc8a6495d33582c9",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/wwas/SKILL.md",
+    "sha": "75ebf6bc77f4fff3d26b4b5352f58015c2d5e762",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/retro/SKILL.md",
+    "sha": "4de7fdc1da55c9e1fb039b2837f09fd47ca2de01",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/live-qa/SKILL.md",
+    "sha": "77440978f254a69d1a763ef4a85b13750d919e7d",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-toolkit/skills/draft-nda/SKILL.md",
+    "sha": "00e4208dd746dd6af5f25ca2843a25e386076376",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-comic/SKILL.md",
+    "sha": "5ee47116466ec9561b90d0df3592ca5033e468b8",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/live-polls/SKILL.md",
+    "sha": "5d09d665ad852a67f0abb8f123eaec43b90f5811",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/create-prd/SKILL.md",
+    "sha": "9aa4b7a5a19af2fe4ade43da564dd607efdf0488",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/pre-mortem/SKILL.md",
+    "sha": "3fc7007114980219fd024b4f7267af795361fdef",
+    "snippet": ""
+  },
+  {
+    "repo": "lemomo-ai/lemo-opuscar",
+    "path": "tools/directory/SKILL.md",
+    "sha": "3e28a83d4031cb8a6ee5c021043ef806509a3d53",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-diagram/SKILL.md",
+    "sha": "e0666db7c87242b681f5b4c1a9b42da0affd043c",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": "secure-planning/skill/SKILL.md",
+    "sha": "95830905ebfde59026e9c4b244e0e096c7aa1ba2",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/sprint-plan/SKILL.md",
+    "sha": "05c49f8c1806e95c3681536cd0e48ca3f2c4d07c",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-toolkit/skills/grammar-check/SKILL.md",
+    "sha": "2770da59b9ba78faa4c9d170a67b00d64be7f299",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/job-stories/SKILL.md",
+    "sha": "767c3f7978ce2fd1c69b566ec665bf9d7ca0235c",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-toolkit/skills/review-resume/SKILL.md",
+    "sha": "e4620d5e64261cd453724f3c714791562adabc1a",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-toolkit/skills/privacy-policy/SKILL.md",
+    "sha": "100a06b4a3f8ccafb36a51e7f710449ec9b729b4",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/user-stories/SKILL.md",
+    "sha": "325d74bbe166460bab9f5e5dbfb01f200649a409",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-post-to-x/SKILL.md",
+    "sha": "1797c1b8e0a057ff148bd718725b17b48b35f31b",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-image-gen/SKILL.md",
+    "sha": "006987b19926d67c2b03bcbd00b99f95a889a897",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-translate/SKILL.md",
+    "sha": "df9137d77d1a8fb0d76e025ceaa48f0cca482170",
+    "snippet": ""
+  },
+  {
+    "repo": "NVIDIA/SkillSpector",
+    "path": "skills/skill-inspector/SKILL.md",
+    "sha": "0c3f28728814c0b7b4216e05606b37031bfa6fa0",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/dummy-dataset/SKILL.md",
+    "sha": "f324581b591b02762b52d9b9c66df7f4839f9b2c",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/release-notes/SKILL.md",
+    "sha": "148bf1cb176851d13531a54facc207824b22f493",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-ai-shipping/skills/code-review/SKILL.md",
+    "sha": "927ad278d706ca36782c722e54371619ab081805",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-slide-deck/SKILL.md",
+    "sha": "7904a4f433e8b419351ececb9bc4662cf4167e70",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-xhs-images/SKILL.md",
+    "sha": "e51d4e9c49668be54d896d0e1cb37026e333231f",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/gtm-motions/SKILL.md",
+    "sha": "ad4dcdc24141925d2a668376076201be1af3bb3a",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-cover-image/SKILL.md",
+    "sha": "e8df53dd0fb32098bb89cee60755e266f043bd27",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-infographic/SKILL.md",
+    "sha": "5c6fc090b78cdd46a34ebff8468e2c5874664239",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/gtm-strategy/SKILL.md",
+    "sha": "4cbf41c642b04fc7d8e13f45e65b2159329cf2fb",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/brainstorm-okrs/SKILL.md",
+    "sha": "74709d80c461458ff4dab3712586f90ee5ec8cc1",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/growth-loops/SKILL.md",
+    "sha": "f6ff788a378318d6138ccf865f69882f525e3ae9",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/outcome-roadmap/SKILL.md",
+    "sha": "c51cfa226a50ab9f14367adc4c54af14b2562da9",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/stakeholder-map/SKILL.md",
+    "sha": "75e8572f996590f81e9fadd80cb57cf9572a504c",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": "skills/planning-with-files/SKILL.md",
+    "sha": "a7424825649cac6f78bc1ad5189514d8e948adbe",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-data-analytics/skills/sql-queries/SKILL.md",
+    "sha": "7780d95a33f2a493a4a8e66d6b523aa089ef97ed",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-post-to-weibo/SKILL.md",
+    "sha": "f947995de7f6fd89cb5ba353f7fd877983f87971",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/strategy-red-team/SKILL.md",
+    "sha": "fe7b7feaaa7a7662d72aac226d40d3abea7e0596",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/summarize-meeting/SKILL.md",
+    "sha": "a103503d8002be02efaff273dcad1777b55f3fd7",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-wechat-summary/SKILL.md",
+    "sha": "589da6e07ff24aa155e8258845c966c7d409c603",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-post-to-wechat/SKILL.md",
+    "sha": "2e29c0bb2531e422e70abad565fc6e73d498e341",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-compress-image/SKILL.md",
+    "sha": "d290ce9c28bb21c1b8fef8a088ac41e94a206128",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/lean-canvas/SKILL.md",
+    "sha": "482791e799d425c3ffb8581c7bd24cb5397b40da",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-podcast-summary/SKILL.md",
+    "sha": "97e36105ae37661d7ad982c47a2b119bcabfcec5",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-format-markdown/SKILL.md",
+    "sha": "919c4d86a0fbc85e4f1d5cf327d42efd1cf58b1f",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-url-to-markdown/SKILL.md",
+    "sha": "e60725aeb8e196dfd5e971dd46ab251d1671fc17",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-market-research/skills/market-sizing/SKILL.md",
+    "sha": "58cc6c2de00e10cbdc94d976448812a7c6a79feb",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-market-research/skills/user-personas/SKILL.md",
+    "sha": "dd486a376020209c3ef62f2e19224e982b731dab",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-market-research/skills/survey-design/SKILL.md",
+    "sha": "4bab363e7ffa13be46302fa71335980cce2a8a5a",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-marketing-growth/skills/product-name/SKILL.md",
+    "sha": "2fff74a3dbbd08309714b53639a8f9906b820275",
+    "snippet": ""
+  },
+  {
+    "repo": "citrolabs/ego-lite",
+    "path": "skills/ego-browser/SKILL.md",
+    "sha": "80dead9e860d0c9bf7cbf3ef6cf763e5b3f7ee6c",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-markdown-to-html/SKILL.md",
+    "sha": "8372edd262ac803b109a70dddaf2d0d8bb15aee0",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-electron-extract/SKILL.md",
+    "sha": "6831fa44175f5b8c0a359ad94c8152779ebd621b",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": ".claude/skills/release-skills/SKILL.md",
+    "sha": "dc5659df47a565d7c50657a35ade77516e56823c",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".pi/skills/planning-with-files/SKILL.md",
+    "sha": "a7424825649cac6f78bc1ad5189514d8e948adbe",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-data-analytics/skills/cohort-analysis/SKILL.md",
+    "sha": "e2d7b0e9fb83e04d7ff584747efedd4d0701d6fd",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/beachhead-segment/SKILL.md",
+    "sha": "f9062151ea756462de19109d5268a65e046c0fcc",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/swot-analysis/SKILL.md",
+    "sha": "c54dd1963d2bfba02916d21a3a5ae34ef46fd1c2",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/ansoff-matrix/SKILL.md",
+    "sha": "19eba3cf58ea03a181c00c7de1bc093f0526f333",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-ai-shipping/skills/shipping-artifacts/SKILL.md",
+    "sha": "f97b48160e6549d2d82b6109cb724a6bcec4e187",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-danger-gemini-web/SKILL.md",
+    "sha": "72408208185a0e51b9fcdd1657149795aeb537ef",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/product-vision/SKILL.md",
+    "sha": "a6443edb2bf108e583ddb339a9163dc6de05b9da",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-market-research/skills/market-segments/SKILL.md",
+    "sha": "9393012c8a4487e8e13fc037284d209bdfc34fbb",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/business-model/SKILL.md",
+    "sha": "237f1f290ee32464fb7c79bde4583fd9465738fa",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/startup-canvas/SKILL.md",
+    "sha": "7c98302acedf89cd83ea2c119621e031c7e64c39",
+    "snippet": ""
+  },
+  {
+    "repo": "lemomo-ai/lemo-opuscar",
+    "path": "plugin/skills/lemo-opuscar/SKILL.md",
+    "sha": "7bc1e0320773c18f698503d9c1de69c98c477369",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-youtube-transcript/SKILL.md",
+    "sha": "ff786ba57986bd585f2c239d5e1ee0ad5fe339dc",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".kiro/skills/planning-with-files/SKILL.md",
+    "sha": "1970c2347cc9107a0d6eef9b48bfe154fe81acaa",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/pestle-analysis/SKILL.md",
+    "sha": "bf2636f5cd9af3dd29ee54b8f3bd721444eda556",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-marketing-growth/skills/marketing-ideas/SKILL.md",
+    "sha": "026abcfa1206ba0d5cfcbf738798ccce96c93480",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-article-illustrator/SKILL.md",
+    "sha": "e5511e02fa5a8663f36d47b7bc0ef1c977f331f4",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".codex/skills/planning-with-files/SKILL.md",
+    "sha": "ef4cb8097a1bf21b515fe592e13ffe870e3e2af5",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/pricing-strategy/SKILL.md",
+    "sha": "26298a3d461e7d218c3a60bdb992d5b9ba03a917",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-market-research/skills/user-segmentation/SKILL.md",
+    "sha": "cf94ddde154142740113c60b2e559e5a8cc7c68a",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/product-strategy/SKILL.md",
+    "sha": "b92514e84b3f1c122255628ac48acbc7403913f8",
+    "snippet": ""
+  },
+  {
+    "repo": "JimLiu/baoyu-skills",
+    "path": "skills/baoyu-danger-x-to-markdown/SKILL.md",
+    "sha": "78b276ccad715c4e22ebaf7d604b76ddf8228f3e",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": "skills/i18n/planning-with-files-es/SKILL.md",
+    "sha": "bee90b7f5ee58f3631ca892dc8eabeff2201d276",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".agents/skills/planning-with-files/SKILL.md",
+    "sha": "fd94d6f840631980feaa4f18dd9601f67ab5e6ff",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": "skills/i18n/planning-with-files-zh/SKILL.md",
+    "sha": "c2cdd968e0363c87ca305203064a02d78053367c",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".gemini/skills/planning-with-files/SKILL.md",
+    "sha": "33e939ea4adffab18cec3079eb2c6f53453e94a0",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": "skills/i18n/planning-with-files-ar/SKILL.md",
+    "sha": "ab42e4d88ff7dc81e7d1d4587581fde9762251b7",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".hermes/skills/planning-with-files/SKILL.md",
+    "sha": "daa267bab2fcd357651a8b20c1725a44a8629484",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": "skills/i18n/planning-with-files-de/SKILL.md",
+    "sha": "ae1ebbd0a5c9d02422e6cc07151c2081b460bfd5",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".cursor/skills/planning-with-files/SKILL.md",
+    "sha": "9217b03d5d351b4784a3a29ecd663901867709dc",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-strategy/skills/value-proposition/SKILL.md",
+    "sha": "c96c645ca3a2d3696b7b5b54be0e7abb1ee43bd3",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-discovery/skills/interview-script/SKILL.md",
+    "sha": "7ec574e0d107507cb6c1926d2620e2ac822c00b6",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-marketing-growth/skills/positioning-ideas/SKILL.md",
+    "sha": "d3f225a0c8b1f5a99cb5ba2b93f7804ab810127d",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-market-research/skills/sentiment-analysis/SKILL.md",
+    "sha": "9368b74ce9d15cb865a704dab3d8d22bca65483d",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-marketing-growth/skills/north-star-metric/SKILL.md",
+    "sha": "e7cf1cc8aa0d49f1718f81dac357fcad2556a8d5",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": "skills/i18n/planning-with-files-zht/SKILL.md",
+    "sha": "6461b10e001a0ab2fc3fb02e39311d2e885c9528",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".factory/skills/planning-with-files/SKILL.md",
+    "sha": "3f42e61af577ac1cf2e2be79311b2ed9571f3760",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-market-research/skills/competitor-analysis/SKILL.md",
+    "sha": "b9cafee194fc0e7560781d4538e05081c112282c",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-product-discovery/skills/metrics-dashboard/SKILL.md",
+    "sha": "636990e363dfdf6204a17ef1325b488d724fcdcc",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-ai-shipping/skills/intended-vs-implemented/SKILL.md",
+    "sha": "08ae3aba7a6ec0718ea3363754a48819ee678064",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/ideal-customer-profile/SKILL.md",
+    "sha": "b07c067e84307a14b66f37e0a4633172cdb47ed9",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-go-to-market/skills/competitive-battlecard/SKILL.md",
+    "sha": "cc0d13b0401d26b24db6647ecd4e35829d6769ef",
+    "snippet": ""
+  },
+  {
+    "repo": "phuryn/pm-skills",
+    "path": "pm-execution/skills/prioritization-frameworks/SKILL.md",
+    "sha": "9936e085e82829e2424df9d096fcd48b8eafb560",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".opencode/skills/planning-with-files/SKILL.md",
+    "sha": "5efd14f95781572c4d7564defcf567a331f2400d",
+    "snippet": ""
+  },
+  {
+    "repo": "OthmanAdi/planning-with-files",
+    "path": ".continue/skills/planning-with-files/SKILL.md",
+    "sha": "9a20438b31031e230d714f07063cce25eb677fb4",
+    "snippet": ""
+  },
+  {
+    "repo": "KKKKhazix/khazix-skills",
+    "path": "aihot/SKILL.md",
+    "sha": "8a836182d003852b2e7b0c88f17284f0ff94ef90",
+    "snippet": ""
+  },
+  {
+    "repo": "KKKKhazix/khazix-skills",
+    "path": "leader/SKILL.md",
+    "sha": "436a289921ec28e97092fd9ef4af019e4358172d",
+    "snippet": ""
+  },
+  {
+    "repo": "Vincentwei1021/video-shotcraft",
+    "path": "SKILL.md",
+    "sha": "5e474675e53aac4fa9449f242241f92cc8b6f7bb",
+    "snippet": ""
+  },
+  {
+    "repo": "KKKKhazix/khazix-skills",
+    "path": "neat-freak/SKILL.md",
+    "sha": "831e624b33c09c026f10667fdfeb6f74592fbcd8",
+    "snippet": ""
+  },
+  {
+    "repo": "KKKKhazix/khazix-skills",
+    "path": "hv-analysis/SKILL.md",
+    "sha": "202fc5e456d7a016295a5bedf1107e5a799b01b8",
+    "snippet": ""
+  },
+  {
+    "repo": "pascalorg/editor",
+    "path": "skills/architect/SKILL.md",
+    "sha": "d8c64462a4005ef664741c0510274ee9ca12f310",
+    "snippet": ""
+  },
+  {
+    "repo": "pascalorg/editor",
+    "path": "skills/pascal-3d/SKILL.md",
+    "sha": "841f5d44e480eed7aca99a538530495adc098ef3",
+    "snippet": ""
+  },
+  {
+    "repo": "KKKKhazix/khazix-skills",
+    "path": "khazix-writer/SKILL.md",
+    "sha": "65cc77eda4dff0edec1ec808edfb7acd67d0b501",
+    "snippet": ""
+  },
+  {
+    "repo": "pascalorg/editor",
+    "path": "skills/furniture-fit/SKILL.md",
+    "sha": "8f2f01252edb69d81ed673d7967a8e605b755783",
+    "snippet": ""
+  },
+  {
+    "repo": "KKKKhazix/khazix-skills",
+    "path": "storage-analyzer/SKILL.md",
+    "sha": "b4adb8cfa212d7cf1e8e58a290dcf7cea2610108",
+    "snippet": ""
+  },
+  {
+    "repo": "pascalorg/editor",
+    "path": ".agents/skills/open-pr/SKILL.md",
+    "sha": "142b20bf5143059f1f3d7b0f9a14e6d9c747c446",
+    "snippet": ""
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "path": "skills/egm-lite/SKILL.md",
+    "sha": "6b9b816ed5e20e1e397479621d9b89afdce4290b",
+    "snippet": ""
+  },
+  {
+    "repo": "latent-spaces/brag",
+    "path": "skills/brag/SKILL.md",
+    "sha": "9be910d50574798f3214b41db604628bf6f9923e",
+    "snippet": ""
+  },
+  {
+    "repo": "eclipse-theia/theia",
+    "path": ".agents/skills/update-dependency/SKILL.md",
+    "sha": "7d23bb9504b9b4bf7fd08cd17660db19322f0431",
+    "snippet": ""
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "path": "skills/egm-draft/SKILL.md",
+    "sha": "904bde288e1eaf57ccd923a8ea0e9c7625801896",
+    "snippet": ""
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "path": "skills/egm-review/SKILL.md",
+    "sha": "d167e88815e0869f43c76d2e08dfae4291c4a087",
+    "snippet": ""
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "path": "skills/egm-resolve/SKILL.md",
+    "sha": "f6e0ace8e6ab4c8e99593a5d8f03463279e2e813",
+    "snippet": ""
+  },
+  {
+    "repo": "eclipse-theia/theia",
+    "path": ".agents/skills/update-default-models/SKILL.md",
+    "sha": "fea51859bf41d96111c7b9ee23d73adff344dcd8",
+    "snippet": ""
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "path": "skills/egm-bootstrap/SKILL.md",
+    "sha": "f976195dacc9023d2c38563acd14b4754ef46d0f",
+    "snippet": ""
+  },
+  {
+    "repo": "latent-spaces/brag",
+    "path": "skills/brag-slim/SKILL.md",
+    "sha": "0399f34acd305bb4d92991190e5302a9b666c774",
+    "snippet": ""
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "path": "skills/egm-brainstorm/SKILL.md",
+    "sha": "ee0ce9f888b6f70e468fe31981d0204342c40d46",
+    "snippet": ""
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "path": "skills/egm-review-loop/SKILL.md",
+    "sha": "d9fe79c5053834c821b615328f7ae267e9a841a2",
+    "snippet": ""
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "path": "skills/egm-drift-report/SKILL.md",
+    "sha": "0eb2914e18d6eed23af9d704860073e3c8110eba",
+    "snippet": ""
+  },
+  {
+    "repo": "google/elephant-goldfish-model",
+    "path": "openai/skills/egm-in-chat/SKILL.md",
+    "sha": "6486c816c43070a91c447c8df60ef6cf7bab5259",
+    "snippet": ""
+  },
+  {
+    "repo": "pascalorg/editor",
+    "path": ".agents/skills/review-architecture/SKILL.md",
+    "sha": "8fad8501b8103478d741aaa542b2476a7cd9f376",
+    "snippet": ""
+  },
+  {
+    "repo": "s1dashu/ip-as-logo-skill",
+    "path": "SKILL.md",
+    "sha": "6aab89157da8faf6b0e0000129e8f5de51553f97",
+    "snippet": ""
+  },
+  {
+    "repo": "butterbase-ai/butterbase-skills",
+    "path": "SKILL.md",
+    "sha": "bb6fa8cabce5c3deca6b034b41dc086cbe4abbab",
+    "snippet": ""
+  },
+  {
+    "repo": "zanwei/design-dna",
+    "path": "SKILL.md",
+    "sha": "56044cee680e0128f2df07802b4cc87ee520cef7",
+    "snippet": ""
+  },
+  {
+    "repo": "xiaopu-ai/web-design",
+    "path": "SKILL.md",
+    "sha": "711ea0164adcffe32289a3fddf69095f48dee4ad",
+    "snippet": ""
+  },
+  {
+    "repo": "DenisSergeevitch/repo-task-proof-loop",
+    "path": "SKILL.md",
+    "sha": "fb37a44f7938b37903e5435173a7a0ac43f0613b",
+    "snippet": ""
+  },
+  {
+    "repo": "gavdalf/total-recall",
+    "path": "SKILL.md",
+    "sha": "581f8f097b920be2a9e97f62ca02b42d835a1147",
+    "snippet": ""
+  },
+  {
+    "repo": "dataforseo/mcp-server-typescript",
+    "path": "SKILL.md",
+    "sha": "1fa97ec3cd207a6a30c3077f10c6f05063c2af29",
+    "snippet": ""
+  },
+  {
+    "repo": "WJZ-P/gemini-skill",
+    "path": "SKILL.md",
+    "sha": "c17eb795eeb7ad7b4e38bce7ff8c1723a4453939",
+    "snippet": ""
+  },
+  {
+    "repo": "zhouwei713/luobo-ppt",
+    "path": "SKILL.md",
+    "sha": "42852130829b0345ddc6a770901c02db134eacd7",
+    "snippet": ""
+  },
+  {
+    "repo": "xiaohuailabs/xiaohu-ip-studio",
+    "path": "SKILL.md",
+    "sha": "f62bbede931b6f95fe5697220698bbde223472f5",
+    "snippet": ""
+  },
+  {
+    "repo": "Yonkoo11/hermes-dojo",
+    "path": "SKILL.md",
+    "sha": "a4a39ae0c0880a59802fe3af00293ed282d64d6c",
+    "snippet": ""
+  },
+  {
+    "repo": "Virus-Axel/godot-solana-sdk",
+    "path": "SKILL.md",
+    "sha": "c4746b32b1065714641e748bc358b52e0c3e0a71",
+    "snippet": ""
+  },
+  {
+    "repo": "Apeironics/prompt-refine-skill",
+    "path": "SKILL.md",
+    "sha": "0907f4cc289d02abace6cb2d250644da0a600687",
+    "snippet": ""
+  },
+  {
+    "repo": "aashaexo/soundshuman",
+    "path": "SKILL.md",
+    "sha": "5076cc1dd357c693b0e70aefa14299001ff908c9",
+    "snippet": ""
+  },
+  {
+    "repo": "luofengmacheng/algorithms",
+    "path": "skill.md",
+    "sha": "118c36991b434c95f6c9a2fcf87916d92d6368af",
+    "snippet": ""
+  },
+  {
+    "repo": "ParthJadhav/ios-marketing-capture",
+    "path": "SKILL.md",
+    "sha": "07851b9df3a81b9f431efd0df514454f2531556b",
+    "snippet": ""
+  },
+  {
+    "repo": "Scottcjn/iota-agent-mcp",
+    "path": "SKILL.md",
+    "sha": "bdef8e8d500dc049649caa7474dbb4c353c0e6e3",
+    "snippet": ""
+  },
+  {
+    "repo": "kiri603/To-Sheet-Music-Skill",
+    "path": "SKILL.md",
+    "sha": "f2af1a14efcaf3eaaa6dc0f91c641bdd46d3a6a7",
+    "snippet": ""
+  },
+  {
+    "repo": "Vivixiao980/xhs-cover-skill",
+    "path": "SKILL.md",
+    "sha": "a0a0725a0e252d37e88aee3ddf94fc5f4771afdf",
+    "snippet": ""
+  },
+  {
+    "repo": "nutllwhy/code-brand-film",
+    "path": "SKILL.md",
+    "sha": "d77bb4e2e78c3dddfc21ac459a58cc4e9ed45cc0",
+    "snippet": ""
+  },
+  {
+    "repo": "Rimagination/dy-note",
+    "path": "SKILL.md",
+    "sha": "0bdf68a87c9c9ace45f0f606dd5dee11b54578fa",
+    "snippet": ""
+  },
+  {
+    "repo": "0xquqi/sun-skill",
+    "path": "SKILL.md",
+    "sha": "2c6dc0d191ea6e20466632caeacede5884b438e9",
+    "snippet": ""
+  },
+  {
+    "repo": "clockless-org/html-anything",
+    "path": "SKILL.md",
+    "sha": "e17641e09f87d2e4eadfd643ff7f41eff598fc1c",
+    "snippet": ""
+  },
+  {
+    "repo": "zy-zmc/tianming-skill",
+    "path": "SKILL.md",
+    "sha": "973a005c8ce0cd2d7bbd65284b133e2caee60f78",
+    "snippet": ""
+  },
+  {
+    "repo": "lz59970062/long-task-wakeup",
+    "path": "SKILL.md",
+    "sha": "d03a94434d35d65e1c3868acca157eb2d50964ce",
+    "snippet": ""
+  },
+  {
+    "repo": "IanShaw027/wemp-operator",
+    "path": "SKILL.md",
+    "sha": "3b57c3a7ee05b61c815f6e3ee24f91b5ebc17a00",
+    "snippet": ""
+  },
+  {
+    "repo": "star23/content-os",
+    "path": "SKILL.md",
+    "sha": "e730f98651822a15f53315c443d82c1077f2fff8",
+    "snippet": ""
+  },
+  {
+    "repo": "forter/agentic-readiness-guide",
+    "path": "SKILL.md",
+    "sha": "ec2acba7dda9fb31766c2181a3dc1b384af4ff2b",
+    "snippet": ""
+  },
+  {
+    "repo": "bzd6661/wechat-article-for-ai",
+    "path": "SKILL.md",
+    "sha": "3a9893b364cee67a92171942680eeb96c33e2117",
+    "snippet": ""
+  },
+  {
+    "repo": "b1rdmania/hinge-profile-optimizer",
+    "path": "SKILL.md",
+    "sha": "82a211040ffcc17e139bcdeb01cd02c43ba8500c",
+    "snippet": ""
+  },
+  {
+    "repo": "LAVARONG/wechat-automation-api",
+    "path": "SKILL.md",
+    "sha": "711cbee25df9acc255682f88fcaec225e09ce7b1",
+    "snippet": ""
+  },
+  {
+    "repo": "risingwavelabs/box0",
+    "path": "SKILL.md",
+    "sha": "231b5495755a7a78bc6c56e43747f8e40f099404",
+    "snippet": ""
+  },
+  {
+    "repo": "assafkip/research-mode",
+    "path": "SKILL.md",
+    "sha": "84fed8f10d0219cc3d85a2484c2fabf0012a8838",
+    "snippet": ""
+  },
+  {
+    "repo": "Sunwood-ai-labs/SourceSage",
+    "path": "SKILL.md",
+    "sha": "d549df067932a262245ea842249b6e13d2f96c0a",
+    "snippet": ""
+  },
+  {
+    "repo": "wzyn20051216/ros-robotics-skill",
+    "path": "SKILL.md",
+    "sha": "e92c11a4fe912374d81941db1b67a026f6ed67ee",
+    "snippet": ""
+  },
+  {
+    "repo": "bangbuilds/code-poem-film",
+    "path": "SKILL.md",
+    "sha": "13ef988bec8bc8187d5190a355ccf186986775bf",
+    "snippet": ""
+  },
+  {
+    "repo": "SemineChen/yueban-image-to-code",
+    "path": "SKILL.md",
+    "sha": "16807f596e70d49c1003a49035f999964863f486",
+    "snippet": ""
+  },
+  {
+    "repo": "tbdavid2019/ai-hedge-fund-API",
+    "path": "skill.md",
+    "sha": "83ea481373c0c87af784f553ab868dea2421a110",
+    "snippet": ""
+  },
+  {
+    "repo": "fuwenhao12/academic-ref-inserter",
+    "path": "SKILL.md",
+    "sha": "02730d564c8a838a78f2df2d8d3bae41b8bc8527",
+    "snippet": ""
+  },
+  {
+    "repo": "amanning3390/deepswarm",
+    "path": "SKILL.md",
+    "sha": "490072a0eef5a79044b97f6f75ae64e762833334",
+    "snippet": ""
+  },
+  {
+    "repo": "bytehola/muse-guardian",
+    "path": "SKILL.md",
+    "sha": "1e52589dcf76412dae86177ab512c8c77e8348fa",
+    "snippet": ""
+  },
+  {
+    "repo": "eddmann/strava-cli",
+    "path": "SKILL.md",
+    "sha": "fda2aacc9e84d76431594059e2e6cb73516e8bcb",
+    "snippet": ""
+  },
+  {
+    "repo": "yinnho/aginxbrowser",
+    "path": "SKILL.md",
+    "sha": "15283c815e86f4af3674b0a31188e9bfa5568895",
+    "snippet": ""
+  },
+  {
+    "repo": "WPeace-HcH/WPeGPT-Analyzer",
+    "path": "SKILL.md",
+    "sha": "661083fd0d1e7091d1eee602a5136f471653b3e1",
+    "snippet": ""
+  },
+  {
+    "repo": "LuZhong-Li/vibe-knowledge-video-skill",
+    "path": "SKILL.md",
+    "sha": "7e92e65a3015122483c2f4d6780553c79a076ff5",
+    "snippet": ""
+  },
+  {
+    "repo": "rafsilva85/credit-optimizer-v5",
+    "path": "SKILL.md",
+    "sha": "a5da6fd9b6db422fc54dd7d83de4975ee371d723",
+    "snippet": ""
+  },
+  {
+    "repo": "ALBEDO-TABAI/lets-go-rss",
+    "path": "SKILL.md",
+    "sha": "2ee24bf951952cb551915a40297b94870bad5cee",
+    "snippet": ""
+  },
+  {
+    "repo": "voltwake/xianyu-monitor",
+    "path": "SKILL.md",
+    "sha": "a6776ae4f6687928c238783e6636ec2acf511fb8",
+    "snippet": ""
+  },
+  {
+    "repo": "iwasa-kosui/tanteki",
+    "path": "SKILL.md",
+    "sha": "5dcf06f69acf7e11f6c3a9233121526cf6edf454",
+    "snippet": ""
+  },
+  {
+    "repo": "MissiaL/avito-api",
+    "path": "SKILL.md",
+    "sha": "bc24af64b82ea48c1d52ddefe1c8573f999167c6",
+    "snippet": ""
+  },
+  {
+    "repo": "KingJing1/podcast-transcript-txt-skill",
+    "path": "SKILL.md",
+    "sha": "d3fe14b1de845fcbe30ca061b8fb4f057666e818",
+    "snippet": ""
+  },
+  {
+    "repo": "joeseesun/qiaomu-skill-publisher",
+    "path": "SKILL.md",
+    "sha": "dcc7234e61018ada69f660aaecd8fbc23a52664f",
+    "snippet": ""
+  },
+  {
+    "repo": "wangzan101/html-to-ppt-pdf",
+    "path": "SKILL.md",
+    "sha": "53023f9b79ead9e2cb67d57cddc2a20353e08525",
+    "snippet": ""
+  },
+  {
+    "repo": "sleepinginsummer/agent-database-cli",
+    "path": "SKILL.md",
+    "sha": "41ede428d41d142fa83be02b68f4457496fcb3e5",
+    "snippet": ""
+  },
+  {
+    "repo": "24601/surreal-skills",
+    "path": "SKILL.md",
+    "sha": "26a43d130afc18d95e5467dd4ec242f55240e439",
+    "snippet": ""
+  },
+  {
+    "repo": "MoonTzai/debate-coach",
+    "path": "SKILL.md",
+    "sha": "19ff8c501d0241089e50636071714c9d2680fb33",
+    "snippet": ""
+  },
+  {
+    "repo": "zjinhu/SwiftMesh",
+    "path": "SKILL.md",
+    "sha": "10f7cdb4bfb129361f334173b5e432cd9dc99da3",
+    "snippet": ""
+  },
+  {
+    "repo": "Sxuan-Coder/alibaba-java-development-guide",
+    "path": "SKILL.md",
+    "sha": "9d860679445c18d0c564a52a475e6b91af3707be",
+    "snippet": ""
+  },
+  {
+    "repo": "freestylefly/daily-reporter-skill",
+    "path": "SKILL.md",
+    "sha": "3402801e409a41a555bf1bd25400a1a742298cdf",
+    "snippet": ""
+  },
+  {
+    "repo": "sstklen/infinite-gratitude",
+    "path": "SKILL.md",
+    "sha": "57d0f88d2e703ac8f2f37b2b8c9c6aaeee3a92d4",
+    "snippet": ""
+  },
+  {
+    "repo": "claude-skills/sveltekit-svelte5-tailwind-skill",
+    "path": "SKILL.md",
+    "sha": "edcc400d619d6ee77bb229e8639991db380f1d6e",
+    "snippet": ""
+  },
+  {
+    "repo": "ostikwhy-blip/claude-code-handoff-skill",
+    "path": "SKILL.md",
+    "sha": "0955efbeca42daa02af77b3fd8b8fbc89ff4b942",
+    "snippet": ""
+  },
+  {
+    "repo": "timoncool/civitai-mcp-ultimate",
+    "path": "SKILL.md",
+    "sha": "24ff936d84d0323f064a389bf4afd69de6219574",
+    "snippet": ""
+  },
+  {
+    "repo": "GitOfUser/workbuddy-checkin",
+    "path": "SKILL.md",
+    "sha": "e9a45487b154baf9f84f7564df4e1abf4302e2aa",
+    "snippet": ""
+  },
+  {
+    "repo": "naoterumaker/japan-gyousei-data",
+    "path": "SKILL.md",
+    "sha": "184de386148e9c10ec2301d425eaf09b742df2ae",
+    "snippet": ""
+  },
+  {
+    "repo": "navyabijoy/crumbs",
+    "path": "SKILL.md",
+    "sha": "3f44542e7ccb6a00fc82ac64863a8e922c6e0e47",
+    "snippet": ""
+  },
+  {
+    "repo": "dalroot/agentic-seo",
+    "path": "SKILL.md",
+    "sha": "53eb2641bfd91004c9349e8150ff09b9d8a11c4e",
+    "snippet": ""
+  },
+  {
+    "repo": "wsbm393/Fable-Skill",
+    "path": "SKILL.md",
+    "sha": "e7b72cd6d0567ef31b5965cb9089f0043b39d303",
+    "snippet": ""
+  },
+  {
+    "repo": "tengj/article-poster-generator",
+    "path": "SKILL.md",
+    "sha": "fda73093bb0e63f924a8b3218e7a88d009823c8d",
+    "snippet": ""
+  },
+  {
+    "repo": "FahrenheitResearch/hermes-weather-plugin",
+    "path": "skill.md",
+    "sha": "a300a95bdd345c0d24b11210e2cdfb96477a82b0",
+    "snippet": ""
+  },
+  {
+    "repo": "ankaboot-source/supabase-selfhost-ops",
+    "path": "SKILL.md",
+    "sha": "025102eaa6a202c2e5773c8bdcc81341bd22c9b0",
+    "snippet": ""
+  },
+  {
+    "repo": "AgentTestingClamp/r02-alirezarezvani-claude-skills-seo",
+    "path": "SKILL.md",
+    "sha": "54e00066a1c6d954f1f8e94af004ad9a9df5e9c4",
+    "snippet": ""
+  },
+  {
+    "repo": "Ai-trainee/awesome-jev",
+    "path": "SKILL.md",
+    "sha": "dd1d047f37fb50ba7c9260d032405eb1d6caa48b",
+    "snippet": ""
+  },
+  {
+    "repo": "shaowen-ye/manuscript-review-skill",
+    "path": "SKILL.md",
+    "sha": "ed14264c74dd17c9f7b029cf0a51f78fc5391098",
+    "snippet": ""
+  },
+  {
+    "repo": "vinceglakas/receipt-pattern",
+    "path": "SKILL.md",
+    "sha": "7a6f86617c1f7fa46f2c3d226d6b1b654553af2d",
+    "snippet": ""
+  },
+  {
+    "repo": "MIKUZ12/ExamPass-Assistant",
+    "path": "SKILL.md",
+    "sha": "3da9132ada1a3ae9722ce6f6253b380cab6a5edb",
+    "snippet": ""
+  },
+  {
+    "repo": "royashbrook/hush",
+    "path": "SKILL.md",
+    "sha": "a78c641d172bcc0d51e52ce5c89e235034200866",
+    "snippet": ""
+  },
+  {
+    "repo": "cruisediary/apple-app-review-skills",
+    "path": "SKILL.md",
+    "sha": "c35d8a4180f236f6de1c6a5d2d40f187715c326f",
+    "snippet": ""
+  },
+  {
+    "repo": "erayack/svelte-building-blocks",
+    "path": "SKILL.md",
+    "sha": "a40e3b4d20b515e4b46e999c01229229c34a654e",
+    "snippet": ""
+  },
+  {
+    "repo": "joshferrara/ghostwriter",
+    "path": "SKILL.md",
+    "sha": "2e981d27b1bb52c6a022578b20c283b7e62d8dd1",
+    "snippet": ""
+  },
+  {
+    "repo": "ChenZeXian/ok-cosmic",
+    "path": "SKILL.md",
+    "sha": "d537512575fc81484cf4227e86565caa472265ff",
+    "snippet": ""
+  },
+  {
+    "repo": "HeiGeAi/opc-team",
+    "path": "SKILL.md",
+    "sha": "1740d0a09689cecc8f4b731ce7e28a569f9521d3",
+    "snippet": ""
+  },
+  {
+    "repo": "SystemTce/dify-skills",
+    "path": "SKILL.md",
+    "sha": "bc75d8600fdcec9b4f97360034496280966ace8b",
+    "snippet": ""
+  },
+  {
+    "repo": "diggiehippie/ai-consulting-onboarding",
+    "path": "SKILL.md",
+    "sha": "c8042f1d1a58fa8256579b4ce24483d5edd4e359",
+    "snippet": ""
+  },
+  {
+    "repo": "MegaTroll222/OMNI-UGC-AD-FACTORY",
+    "path": "SKILL.md",
+    "sha": "3c57948f719b6884591ed7596e48ce2ef7fcea85",
+    "snippet": ""
+  },
+  {
+    "repo": "V413havai/vaibhav-video-editor",
+    "path": "SKILL.md",
+    "sha": "474d5f8010968657ec524cde340281224e7761cd",
+    "snippet": ""
+  },
+  {
+    "repo": "Keize-Tang/Scholarrelay-writing-law-paper-with-agent-skill",
+    "path": "SKILL.md",
+    "sha": "5e13d667a7b1165054d35b1df78d22f57ace0736",
+    "snippet": ""
+  },
+  {
+    "repo": "Maciejdziuba/local-ai-model-matcher",
+    "path": "SKILL.md",
+    "sha": "d87adc18d055b11720e1d4c6a845f3085943bee9",
+    "snippet": ""
+  },
+  {
+    "repo": "Jill0099/causal-inference-mixtape",
+    "path": "SKILL.md",
+    "sha": "08a45d5633a96de36f339ea428e70a72cca39d33",
+    "snippet": ""
+  },
+  {
+    "repo": "996pm/interaction-prd",
+    "path": "SKILL.md",
+    "sha": "6b1925bcf22a0da3ed3b1aa02f8c5c6cda54a579",
+    "snippet": ""
+  },
+  {
+    "repo": "robertoallende/fancy-kanban",
+    "path": "SKILL.md",
+    "sha": "fc1ba27f15e03ff0d342d1f0f54a9d34216338cf",
+    "snippet": ""
+  },
+  {
+    "repo": "liangdabiao/perler-beads-skill",
+    "path": "SKILL.md",
+    "sha": "e2a269c54c49ab9d7452a6409a976dabd22606cf",
+    "snippet": ""
+  },
+  {
+    "repo": "alchaincyf/huashu-slide-doubao",
+    "path": "SKILL.md",
+    "sha": "14ea6bbe010882a6c914c5a98bc368a8fba920d2",
+    "snippet": ""
+  },
+  {
+    "repo": "joyozhang333-lgtm/human-design-llm",
+    "path": "SKILL.md",
+    "sha": "b61ac7cc433a18aaa92d111c4e6e9ceec444c8cf",
+    "snippet": ""
+  },
+  {
+    "repo": "porcupine-md/jonggrang",
+    "path": "SKILL.md",
+    "sha": "c5a0d9d6159cfb1c06910e51d595ac8f435bd397",
+    "snippet": ""
+  },
+  {
+    "repo": "xiaoshiyilangzhao1996-droid/Skill-Schema-V2",
+    "path": "SKILL.md",
+    "sha": "036f23f9fbe7ab236acb17a706c9c713cf66c882",
+    "snippet": ""
+  },
+  {
+    "repo": "hltcoe/routir",
+    "path": "SKILL.md",
+    "sha": "7df2c0f763c0a3fbe3ca62506ca2532b74b45e2c",
+    "snippet": ""
+  },
+  {
+    "repo": "tb5z035i/arxiv-digest",
+    "path": "SKILL.md",
+    "sha": "363971aa686cdc7700e62b3211c6c6e49fcfaade",
+    "snippet": ""
+  },
+  {
+    "repo": "SumOneHK/short-drama-scriptwriter",
+    "path": "SKILL.md",
+    "sha": "ad9b2da226402aaa612bbdfd1526b9cf81c696d9",
+    "snippet": ""
+  },
+  {
+    "repo": "ElmatadorZ/Genesis-Mind-Cognitive-Skill",
+    "path": "SKILL.md",
+    "sha": "e8b8c7ba38535adabca2d0e6b3c8fd6e4b18aa45",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/idea-refine/SKILL.md",
+    "sha": "e2a2be0bead74b2916979bfddde38eff24a67ba6",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/interview-me/SKILL.md",
+    "sha": "200f9186ffa234708aa5deec1946c6dfcb7a7335",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/using-agent-skills/SKILL.md",
+    "sha": "30e644445003bb0a73cd38965ca8f11166333734",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/context-engineering/SKILL.md",
+    "sha": "7c8084e595107679326e5beed531f2cd3a1a8b84",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/shipping-and-launch/SKILL.md",
+    "sha": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/code-simplification/SKILL.md",
+    "sha": "c4f794aa3fc63ea041989b30be7a3887c79c53ed",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "connect/SKILL.md",
+    "sha": "14e8164b05f0414124cc345c2c7ce4d161dbb39e",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/ci-cd-and-automation/SKILL.md",
+    "sha": "eab42601b1d0d780cdf3b998e11c48773b75a436",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/security-and-hardening/SKILL.md",
+    "sha": "03e427de05f2780d7b4618542be9ed1c03ea84a9",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/documentation-and-adrs/SKILL.md",
+    "sha": "8c144fa000889ac149fc79303cb0d4cb5faaf2c8",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/frontend-ui-engineering/SKILL.md",
+    "sha": "cdb6a19a02b75761dc535a16b3b741fb4bd2d1fb",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/spec-driven-development/SKILL.md",
+    "sha": "b96b9f757adcff8c71ab9da3bce638791763a8fa",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/code-review-and-quality/SKILL.md",
+    "sha": "24607e441094e345150cdf714bc86c11f928d987",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "skill-share/SKILL.md",
+    "sha": "7d50a28ba5b8bb65fd6bd13675969258db64f739",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "mcp-builder/SKILL.md",
+    "sha": "c9ef8a261f80e0c37dc73300ce90679e946c4407",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/api-and-interface-design/SKILL.md",
+    "sha": "ce58d72ed0ee6568400f36564c94becfaeede717",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/doubt-driven-development/SKILL.md",
+    "sha": "482bb4253ad86e1abdc2a55ee759b7139aaf35da",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/performance-optimization/SKILL.md",
+    "sha": "f0f266ca3f07f012718876d7575adecedd10de44",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "connect-apps/SKILL.md",
+    "sha": "094c77d410fbe5809dc82a92b7aab4cdd3a4b432",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/accessibility-engineering/SKILL.md",
+    "sha": "6ac467875c614a3354a4df1afa432ab02d4bc705",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/deprecation-and-migration/SKILL.md",
+    "sha": "8789d4e0eba0f65b35da842430b345d4c76877e9",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/source-driven-development/SKILL.md",
+    "sha": "6fa3f7080e1536ab68b5dbad8cdd4c38e8a96a1a",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "theme-factory/SKILL.md",
+    "sha": "90dfceaf2ecdc191a4dcfb0069768a9560638998",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "skill-creator/SKILL.md",
+    "sha": "40699358f2f8098e860838cd68b0382a31c72262",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "canvas-design/SKILL.md",
+    "sha": "9f63fee82de84cd4230e1d0e322247b61eb4c94c",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/incremental-implementation/SKILL.md",
+    "sha": "141010b667e6771779c1cc50a1b7d3b39ad300a3",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "image-enhancer/SKILL.md",
+    "sha": "eeb9fac33cf65bc8ada5d862544ae7bf528e2022",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "template-skill/SKILL.md",
+    "sha": "50a4f9b104357d96361e257adb70454604cd15c0",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "webapp-testing/SKILL.md",
+    "sha": "4726215301db64a0cc4d41fc3219c61f37a30f4a",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "internal-comms/SKILL.md",
+    "sha": "56ea935b74f371bfeb4c7d3c19d5139df866e73b",
+    "snippet": ""
+  },
+  {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "file-organizer/SKILL.md",
+    "sha": "66762b8349d70c3a12643a55b04d39d0ebdc349f",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/git-workflow-and-versioning/SKILL.md",
+    "sha": "29032bb413f69037f13a3a0c1b0ecea2336be514",
+    "snippet": ""
+  },
+  {
+    "repo": "addyosmani/agent-skills",
+    "path": "skills/planning-and-task-breakdown/SKILL.md",
+    "sha": "a30ecd63ffb7009dc9b4187918fc8838c5697354",
+    "snippet": ""
+  }
+]

@@ -1,0 +1,21 @@
+categories:
+  - name: 代码审查
+    keywords: [review, code review, lint, audit, 审查, 评审]
+  - name: 测试与质量
+    keywords: [test, testing, tdd, qa, playwright, pytest, 测试, 质量]
+  - name: 前端与 UI
+    keywords: [frontend, ui, ux, css, tailwind, react, vue, svelte, 前端, 设计]
+  - name: 文档与写作
+    keywords: [docs, documentation, readme, write, writing, 文档, 写作]
+  - name: 研究与学习
+    keywords: [research, paper, literature, study, 研究, 论文, 学习]
+  - name: 产品与营销
+    keywords: [marketing, seo, copywriting, growth, product, 营销, 增长, 产品]
+  - name: 运维与部署
+    keywords: [devops, deploy, kubernetes, docker, ci, cd, 部署, 运维]
+  - name: 数据与 AI
+    keywords: [data, sql, machine learning, llm, rag, 数据, 模型]
+  - name: 安全与合规
+    keywords: [security, compliance, vulnerability, 安全, 合规, 漏洞]
+  - name: 效率与协作
+    keywords: [workflow, planning, project, handover, memory, 流程, 计划, 协作]

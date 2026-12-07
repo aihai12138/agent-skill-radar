@@ -1,0 +1,27 @@
+# 第一版以种子仓库为主，避免依赖 GitHub Code Search 的 auth 和配额。
+# 后续可把 search_queries 打开，扩大发现范围。
+
+seed_repos:
+  - obra/superpowers
+  - anthropics/skills
+  - mattpocock/skills
+  - affaan-m/ECC
+  - vercel-labs/skills
+  - sickn33/agentic-awesome-skills
+  - wshobson/agents
+  - addyosmani/agent-skills
+  - nextlevelbuilder/ui-ux-pro-max-skill
+  - multica-ai/andrej-karpathy-skills
+  - coreyhaines31/marketingskills
+  - petrkindlmann/qa-skills
+  - off-grid-ai/skills
+  - jianshuo/claude-skills
+  - WenyuChiou/ai-research-skills
+
+search_queries:
+  - "topic:agent-skills"
+  - "topic:claude-skills"
+  - "topic:agentskills"
+  - "SKILL.md agent skills in:readme"
+
+skip_repos: []
