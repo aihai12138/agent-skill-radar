@@ -1,0 +1,26 @@
+# 静态风险规则。命中只代表“值得人工看一眼”，不代表一定危险。
+patterns:
+  - id: shell_exec
+    label: 执行 shell 命令
+    severity: medium
+    regex: '(?i)\b(?:bash|sh|zsh|powershell|cmd\.exe)\b'
+  - id: network_fetch
+    label: 访问外部网络
+    severity: medium
+    regex: '(?i)\b(?:curl|wget|fetch\(|requests\.(?:get|post)|urllib)\b'
+  - id: secret_access
+    label: 读取环境变量或密钥
+    severity: high
+    regex: '(?i)(?:os\.environ|process\.env|getenv|API_KEY|ACCESS_TOKEN|SECRET_KEY)'
+  - id: destructive_command
+    label: 破坏性命令
+    severity: high
+    regex: '(?i)(?:rm\s+-rf|del\s+/[sfq]|sudo\s+rm|format\s+[a-z]:)'
+  - id: external_url
+    label: 含外部链接
+    severity: info
+    regex: 'https?://[^\s)>]+'
+  - id: install_command
+    label: 含安装命令
+    severity: info
+    regex: '(?i)(?:npm\s+(?:i|install)|pip\s+install|npx\s+skills\s+add|git\s+clone)'

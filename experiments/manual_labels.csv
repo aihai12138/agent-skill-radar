@@ -1,0 +1,31 @@
+﻿skill_id,repo,path,label_category,label_useful,label_risk,notes
+70,morluto/rea,.agents/skills/rea-analysis-optimization/SKILL.md,效率与协作,yes,none,性能优化工作流 不是测试
+23,anthropics/skills,skills/brand-guidelines/SKILL.md,前端与 UI,yes,none,品牌样式规范
+62,anthropics/skills,skills/xlsx/SKILL.md,数据与 AI,yes,none,表格处理
+86,garrytan/gstack,design-shotgun/SKILL.md,前端与 UI,yes,none,设计变体生成
+52,garrytan/gstack,ios-fix/SKILL.md,测试与质量,yes,low,iOS 缺陷修复 会依赖本地工具
+50,garrytan/gstack,qa-only/SKILL.md,测试与质量,yes,none,只报告缺陷
+117,DietrichGebert/ponytail,skills/ponytail-gain/SKILL.md,效率与协作,maybe,none,一次性展示收益
+121,coreyhaines31/marketingskills,skills/cro/SKILL.md,产品与营销,yes,none,转化率优化
+137,coreyhaines31/marketingskills,skills/pricing/SKILL.md,产品与营销,yes,none,定价策略
+229,sickn33/agentic-awesome-skills,skills/a4a/SKILL.md,效率与协作,yes,medium,连接外部 agent 网络
+256,sickn33/agentic-awesome-skills,skills/court/SKILL.md,效率与协作,maybe,none,多 agent 辩论流程
+272,sickn33/agentic-awesome-skills,skills/learn/SKILL.md,研究与学习,yes,none,自适应学习
+239,sickn33/agentic-awesome-skills,skills/post/SKILL.md,产品与营销,yes,none,社交平台配图
+297,sickn33/agentic-awesome-skills,skills/to-prd/SKILL.md,效率与协作,yes,none,对话转 PRD
+162,K-Dense-AI/scientific-agent-skills,skills/cirq/SKILL.md,数据与 AI,yes,none,量子计算框架
+206,K-Dense-AI/scientific-agent-skills,skills/medchem/SKILL.md,数据与 AI,yes,none,药物化学筛选
+169,K-Dense-AI/scientific-agent-skills,skills/rdkit/SKILL.md,数据与 AI,yes,none,化学信息学工具
+305,github/awesome-copilot,skills/ponder/SKILL.md,效率与协作,yes,none,收敛式 deliberation
+408,yikart/AiToEarn,skills/doubao-skill-aitoearn/skills/image-edit/SKILL.md,前端与 UI,yes,none,图片编辑
+371,alirezarezvani/claude-skills,c-level-agents/skills/decide/SKILL.md,效率与协作,yes,none,决策流程
+392,alirezarezvani/claude-skills,.gemini/skills/operator-audit/SKILL.md,安全与合规,no,none,只是相对路径别名 不独立
+370,alirezarezvani/claude-skills,.gemini/skills/sprint-health/SKILL.md,效率与协作,no,none,只是相对路径别名 不独立
+332,alirezarezvani/claude-skills,.gemini/skills/wiki-lint/SKILL.md,文档与写作,no,none,只是相对路径别名 不独立
+365,googleworkspace/cli,skills/gws-meet/SKILL.md,效率与协作,yes,none,Google Meet 管理
+493,OthmanAdi/planning-with-files,skills/planning-with-files/SKILL.md,效率与协作,yes,none,文件式长期计划
+462,JimLiu/baoyu-skills,skills/baoyu-electron-extract/SKILL.md,安全与合规,yes,medium,从 Electron 应用抽取资源
+466,phuryn/pm-skills,pm-go-to-market/skills/beachhead-segment/SKILL.md,产品与营销,yes,none,早期市场细分
+423,phuryn/pm-skills,pm-execution/skills/job-stories/SKILL.md,文档与写作,yes,none,job stories 写作
+484,phuryn/pm-skills,pm-product-strategy/skills/product-strategy/SKILL.md,产品与营销,yes,none,产品策略画布
+426,phuryn/pm-skills,pm-execution/skills/user-stories/SKILL.md,文档与写作,yes,none,用户故事写作

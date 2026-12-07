@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="60%" stop-color="#111a35"/>
+      <stop offset="100%" stop-color="#1b2450"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+
+  <g stroke="#1e293b" stroke-width="1" opacity="0.5">
+    <path d="M0 40 H1200 M0 80 H1200 M0 120 H1200 M0 160 H1200 M0 200 H1200 M0 240 H1200"/>
+    <path d="M40 0 V260 M80 0 V260 M120 0 V260 M160 0 V260 M200 0 V260 M240 0 V260 M280 0 V260 M320 0 V260"/>
+  </g>
+
+  <g transform="translate(160,130)">
+    <circle r="100" fill="none" stroke="#334155" stroke-width="1.5"/>
+    <circle r="68" fill="none" stroke="#334155" stroke-width="1.2"/>
+    <circle r="36" fill="none" stroke="#334155" stroke-width="1"/>
+    <path d="M0 0 L100 0 A100 100 0 0 1 70 70 Z" fill="url(#beam)"/>
+    <line x1="-100" y1="0" x2="100" y2="0" stroke="#334155" stroke-width="1"/>
+    <line x1="0" y1="-100" x2="0" y2="100" stroke="#334155" stroke-width="1"/>
+    <circle cx="0" cy="0" r="4" fill="#38bdf8"/>
+    <circle cx="72" cy="-58" r="9" fill="url(#glow)"/>
+    <circle cx="72" cy="-58" r="3.5" fill="#e0f2fe"/>
+    <circle cx="-45" cy="62" r="7" fill="url(#glow)"/>
+    <circle cx="-45" cy="62" r="3" fill="#e0f2fe"/>
+    <circle cx="28" cy="84" r="6" fill="url(#glow)"/>
+    <circle cx="28" cy="84" r="2.5" fill="#e0f2fe"/>
+  </g>
+
+  <text x="350" y="92" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#38bdf8" letter-spacing="3">AI SKILL SCOUT</text>
+  <text x="350" y="148" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#f8fafc">Agent Skill Radar</text>
+  <text x="352" y="188" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#cbd5e1">给 AI 技能做一次体检：它干啥、你需不需要、怎么装、有没有坑。</text>
+  <text x="352" y="224" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#64748b">667 个真实技能  ·  132 个 GitHub 仓库  ·  9 大分类  ·  大白话讲解</text>
+</svg>

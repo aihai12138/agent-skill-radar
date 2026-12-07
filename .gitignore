@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+data/*.db
+data/snapshots/*
+!data/snapshots/.gitkeep
+
+.DS_Store
+.idea/
+.vscode/
+
+# 本地 README 渲染预览，不入库
+docs/README_preview.html
