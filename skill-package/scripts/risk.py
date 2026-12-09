@@ -37,12 +37,15 @@ def main():
         return
 
     for finding in findings:
+        loc = finding.get("location") or ""
         print(
             f"- {finding.get('label')} [{finding.get('severity')}] "
-            f"命中 {finding.get('count', 0)} 次"
+            f"命中 {finding.get('count', 0)} 次" + (f"（{loc}）" if loc else "")
         )
-        for evidence in finding.get("evidence") or []:
-            print(f"    {evidence}")
+        links = finding.get("evidence_links") or []
+        for i, evidence in enumerate(finding.get("evidence") or []):
+            url = links[i].get("url") if i < len(links) else None
+            print(f"    {evidence}" + (f"\n      → {url}" if url else ""))
     print("说明：这些是静态文本信号，只提示需要人工查看，不构成安全结论。")
 
 

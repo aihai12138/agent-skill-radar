@@ -17,6 +17,7 @@ def main():
     parser.add_argument("--category", default="")
     parser.add_argument("--chinese-only", action="store_true")
     parser.add_argument("--risk", default="")
+    parser.add_argument("--fun-only", action="store_true", help="只看「有趣的玩意」标签")
     parser.add_argument("--limit", type=int, default=5)
     parser.add_argument("--catalog", default=str(DEFAULT_CATALOG))
     args = parser.parse_args()
@@ -38,6 +39,8 @@ def main():
             continue
         if args.risk and skill.get("risk_level") != args.risk:
             continue
+        if args.fun_only and not skill.get("fun_badge"):
+            continue
         results.append(skill)
 
     results.sort(
@@ -57,6 +60,8 @@ def main():
         print(f"   大白话：{skill.get('plain_summary') or skill.get('description', '')[:180]}")
         print(f"   你需要它，如果：{skill.get('need_if', '暂未整理')}")
         print(f"   数据完整程度：{skill.get('content_grade', '仅索引')}")
+        if skill.get("fun_badge"):
+            print(f"   🎭 有趣的玩意：{skill['fun_badge']} —— {skill.get('fun_why', '')}")
         print(f"   source: {skill.get('source_url', '')}")
 
 

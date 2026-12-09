@@ -82,9 +82,8 @@ def main():
                 continue
             doc = parse_skill_file(text, path)
             combined = "\n".join([doc.body, readme_text or ""])
+            # 分类只用名字+介绍，不拿正文兜底：正文顺带提到的词会把用途带偏。
             category, _ = categorize(f"{doc.name} {doc.description}", categories)
-            if category == "其他":
-                category, _ = categorize(combined, categories)
             risk_level, findings = scan_risks(text, patterns)
             quality, reasons, missing = score_quality(doc, repo, readme_text)
             popularity = popularity_score(repo)

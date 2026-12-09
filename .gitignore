@@ -5,8 +5,17 @@ __pycache__/
 *.egg-info/
 
 data/*.db
+data/*.db.bak*
 data/snapshots/*
 !data/snapshots/.gitkeep
+
+# 采集中间产物与一次性调试脚本，不入库
+data/_*.txt
+data/probe_extract.py
+data/batch*_top_repos.txt
+data/batch*_candidates.json
+data/new_candidates.json
+data/new_repo_meta.json
 
 .DS_Store
 .idea/

@@ -1,0 +1,38 @@
+{
+  "reviewed_at": "2026-12-08",
+  "purpose": "核验位置感知规则后的风险误报率：标题风险命中是真会执行，还是文档/配置里提到",
+  "method": "对全部 high + 随机抽 20 条带可执行信号的 medium/low，逐条看 evidence 原文判定",
+  "rules_version": "v2 位置感知（代码块/命令行才算可执行，说明文字降级为 info）",
+
+  "high_review": {
+    "total": 16,
+    "true_positive": 13,
+    "false_positive": 3,
+    "note": "真信号如读密钥、curl 联网、执行脚本；误报是把代码块里的配置/示例当命令"
+  },
+  "high_false_positive_cases": [
+    {"id": 225, "name": "e2e", "reason": "url: 'http://127.0.0.1:3000' 是 playwright 配置，非网络请求"},
+    {"id": 234, "name": "hono", "reason": "app.use(cors({origin:...})) 是框架示例代码，非实际外联"},
+    {"id": 155, "name": "esm", "reason": "model=..., url='https://biohub.ai' 是模型参数配置"}
+  ],
+
+  "medium_sample_review": {
+    "sampled": 20,
+    "seed": 42,
+    "true_positive": 17,
+    "false_positive": 3,
+    "note": "修正 PowerShell 叙述/注释误判前的抽样；修正后重扫，这 3 条已降级"
+  },
+  "medium_false_positive_cases_fixed": [
+    {"id": 49, "name": "careful", "reason": "'PowerShell and its aliases...' 是叙述句"},
+    {"id": 237, "name": "treg", "reason": "'PowerShell prefer it to inline JSON' 是叙述句"},
+    {"id": 488, "name": "planning-with-files-zh", "reason": "注释行 '# Windows PowerShell'（同 skill 另有真命令 sh script.sh，仍为 medium）"}
+  ],
+
+  "conclusion": {
+    "high_precision": "13/16 = 81.3%",
+    "false_positive_rate_high": "18.7%",
+    "before_v2": "位置感知前 claude-api 等文档被判 high，属于系统性误报；v2 后这类已降为 low",
+    "honest_statement": "规则仍有约两成误报，主要来自代码块里的配置/示例被当命令。风险等级只能当线索，必须带证据人工复核，不构成安全认证。"
+  }
+}

@@ -43,6 +43,9 @@ def main():
     print(f"你需要它，如果：{skill.get('need_if') or '暂未整理'}")
     print(f"可以先不装，如果：{skill.get('skip_if') or '暂未整理'}")
     print(f"可以这样问 AI：{skill.get('example_ask') or '帮我用大白话解释这个 skill'}")
+    if skill.get("fun_badge"):
+        print(f"🎭 有趣的玩意：{skill['fun_badge']}")
+        print(f"   为什么会在这：{skill.get('fun_why', '')}")
     print(f"源文件：{skill.get('source_url')}")
     print("安装命令：")
     commands = skill.get("install_commands") or []

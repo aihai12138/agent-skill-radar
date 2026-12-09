@@ -1,4 +1,6 @@
 # 静态风险规则。命中只代表“值得人工看一眼”，不代表一定危险。
+# 位置感知：shell_exec/network_fetch/secret_access/destructive_command 这四条
+# 只有在代码块（```）里命中才算真信号；在说明文字里提到一律降为 info。
 patterns:
   - id: shell_exec
     label: 执行 shell 命令
@@ -16,6 +18,10 @@ patterns:
     label: 破坏性命令
     severity: high
     regex: '(?i)(?:rm\s+-rf|del\s+/[sfq]|sudo\s+rm|format\s+[a-z]:)'
+  - id: declared_bash
+    label: 声明使用 Bash 工具
+    severity: medium
+    regex: '(?i)allowed-tools:[^\n]*\b(?:bash|shell)\b'
   - id: external_url
     label: 含外部链接
     severity: info

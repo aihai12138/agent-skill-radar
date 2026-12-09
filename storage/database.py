@@ -67,6 +67,7 @@ class Database:
                 label TEXT,
                 severity TEXT,
                 count INTEGER DEFAULT 0,
+                location TEXT,
                 evidence TEXT,
                 collected_at TEXT
             );
@@ -74,6 +75,10 @@ class Database:
             CREATE INDEX IF NOT EXISTS idx_skills_repo ON skills(repo_full_name);
             CREATE INDEX IF NOT EXISTS idx_skills_category ON skills(category);
         """)
+        # 老库迁移：补 location 列
+        cols = {r[1] for r in self.conn.execute("PRAGMA table_info(findings)")}
+        if "location" not in cols:
+            self.conn.execute("ALTER TABLE findings ADD COLUMN location TEXT")
         self.conn.commit()
 
     def save_repo(self, repo):
@@ -150,14 +155,15 @@ class Database:
         for finding in findings or []:
             self.conn.execute("""
                 INSERT INTO findings (
-                    skill_id, rule_id, label, severity, count, evidence, collected_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?)
+                    skill_id, rule_id, label, severity, count, location, evidence, collected_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
             """, (
                 skill_id,
                 finding.get("rule_id"),
                 finding.get("label"),
                 finding.get("severity"),
                 finding.get("count", 0),
+                finding.get("location"),
                 _dump(finding.get("evidence")),
                 _now(),
             ))

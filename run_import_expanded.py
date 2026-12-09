@@ -99,9 +99,8 @@ def main():
         text = frag if frag and frag.strip().startswith("---") else fallback_text(path)
         doc = parse_skill_file(text, path)
 
+        # 分类只用名字+介绍，不拿正文兜底：正文顺带提到的词会把用途带偏。
         category, _ = categorize(f"{doc.name} {doc.description}", categories)
-        if category == "其他":
-            category, _ = categorize(f"{doc.description} {repo.get('description','')}", categories)
 
         risk_level, findings = scan_risks(text, patterns)
         quality, _reasons, _missing = score_quality(doc, repo, "")

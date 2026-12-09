@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T08:57:09+00:00",
+  "generated_at": "2026-12-07T09:36:26+00:00",
   "catalog_count": 667,
   "labeled_count": 30,
   "compared_count": 30,
-  "category_accuracy": 0.367,
+  "category_accuracy": 0.3,
   "risk_agreement": 0.567,
   "note": ""
 }

@@ -1,8 +1,10 @@
 """从 SQLite 导出 catalog.json 和 CATALOG.md。"""
 import json
+import re
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
+from analyzer.usage import build_usage
 from config.settings import CATALOG_MD_PATH, CATALOG_PATH, ROOT, SKILL_CATALOG_PATH
 from storage.database import Database
 
@@ -16,6 +18,19 @@ def _loads(value, default):
         except json.JSONDecodeError:
             return default
     return value or default
+
+
+def _evidence_with_url(evidence_list, source_url):
+    """把 'L135: xxx' 证据升级成带 GitHub 跳转链接的对象。"""
+    out = []
+    for ev in _loads(evidence_list, []):
+        item = {"text": ev}
+        m = re.match(r"L(\d+):", str(ev))
+        if m and source_url:
+            # blob 链接加 #L135 可跳到原文对应行；blob 没有行号时用 #L
+            item["url"] = f"{source_url}#L{m.group(1)}"
+        out.append(item)
+    return out
 
 
 def _load_plain():
@@ -44,6 +59,7 @@ def build_catalog(db=None):
     skills = []
     for row in rows:
         detail = db.get_skill(row["id"]) or {}
+        usage = build_usage(row.get("name") or "", row.get("description") or "")
         skills.append({
             "id": row["id"],
             "name": row["name"],
@@ -52,10 +68,11 @@ def build_catalog(db=None):
             "category": row["category"],
             "description": row["description"],
             "content_grade": _grade(row.get("content")),
-            "plain_summary": plain_map.get(row["category"], plain_map["其他"])["plain"],
-            "need_if": plain_map.get(row["category"], plain_map["其他"])["need"],
-            "skip_if": plain_map.get(row["category"], plain_map["其他"])["skip"],
-            "example_ask": plain_map.get(row["category"], plain_map["其他"])["example"],
+            "plain_summary": usage["plain_summary"],
+            "need_if": usage["need_if"],
+            "skip_if": usage["avoid_if"],
+            "example_ask": usage["example_prompt"],
+            "usage_source": usage["source"],
             "stars": row.get("stars") or 0,
             "forks": row.get("forks") or 0,
             "pushed_at": row.get("pushed_at") or "",
@@ -72,7 +89,11 @@ def build_catalog(db=None):
                     "label": f.get("label"),
                     "severity": f.get("severity"),
                     "count": f.get("count", 0),
+                    "location": f.get("location") or "未标注",
                     "evidence": _loads(f.get("evidence"), []),
+                    "evidence_links": _evidence_with_url(
+                        f.get("evidence"), row.get("source_url") or ""
+                    ),
                 }
                 for f in detail.get("findings", [])
             ],
