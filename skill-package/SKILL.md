@@ -81,11 +81,27 @@ allowed-tools: Bash, Read
 我想让 AI 帮我查资料写报告，应该装哪个 skill？别讲术语。
 ```
 
+用户说「打开面板 / 给我看看有哪些 skill / 我想直接看榜单 / 可视化看一下」时，直接把下面这个已经发布的看板链接发给他，让他点开：
+
+```text
+https://agent-skill-radar.app.workbuddy.host/?sharecode=VLL4PRV5AZ
+```
+
+要点：**`?sharecode=VLL4PRV5AZ` 这串必须带上**，丢了会 403 进不去。这个看板是发布好的，不用装任何东西、不用联网到本机、不用起服务。如果链接偶尔打不开（502），说明托管沙箱暂时没就绪，过一会儿再试；本地 8501 那个只在本机有效，不要发给别人。
+
 ## 给 AI 的使用流程
 
 当用户问「有什么 skill 可以用」「帮我找一个某某技能的 skill」「这个 skill 安全吗」「哪个 skill 适合某某场景」时，使用本技能。
 
 **总原则：先查证，再回答。不要凭记忆直接说 skill 名或安全结论。**
+
+0. 用户想「看面板 / 看榜单 / 可视化浏览 / 直接看看有哪些 skill」时，不要跑脚本，直接把已发布的看板链接发给他：
+
+```text
+https://agent-skill-radar.app.workbuddy.host/?sharecode=VLL4PRV5AZ
+```
+
+带完整 sharecode。只有用户明确要文字答案、或没法打开浏览器时，才用下面的命令行脚本逐条回答。
 
 1. 找技能时运行：
 
