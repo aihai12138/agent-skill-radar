@@ -61,6 +61,27 @@ allowed-tools: Bash, Read
 我还不会装 AI 技能，请你用大白话告诉我：agent-skill-radar 这个工具是干什么的，我需不需要它，以及我该怎么开始。
 ```
 
+## 怎么更新
+
+「更新」分两种，别混为一谈：
+
+**① 只更新数据（技能变多了、快照更新了）** —— 在这个技能目录里跑：
+
+```bash
+python scripts/refresh.py --check    # 先看本地和远端差多少，不写入
+python scripts/refresh.py            # 从 GitHub 拉最新 catalog.json 覆盖本地
+```
+
+它只更新 `data/catalog.json` 这一份数据，不动 SKILL.md 和脚本。用户说「更新数据 / 技能是不是变多了 / 拉最新快照」时跑这个。拉失败会保留本地旧快照、不会损坏数据。
+
+**② 更新技能本身（SKILL.md 改了、新增了脚本、像看板链接这种新用法）** —— 数据刷新解决不了，得重新安装整个 skill-package。给用户这句话，让他复制发给自己的 AI：
+
+```text
+请从 https://github.com/aihai12138/agent-skill-radar 重新拉最新的 skill-package，覆盖安装我本地的 agent-skill-radar 技能，装好后告诉我更新了什么。
+```
+
+要点：重装前先备份自己改过的东西；AI 工具若不支持"覆盖安装"，就先删掉旧技能再按「一句话安装」重装一遍。用户分不清该用哪种时，**默认建议重装**——最不容易漏。
+
 ## 装好后一句话使用
 
 直接复制这些话发给 AI 即可：
